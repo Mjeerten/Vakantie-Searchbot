@@ -286,7 +286,7 @@
     if (!c || !Array.isArray(c.groups)) { box.append(el("div", { class: "empty" }, el("strong", { text: "No checklist yet" }))); return; }
     const done = (c.done && typeof c.done === "object") ? c.done : {};
     const all = c.groups.flatMap((g) => g.items || []), n = all.filter((i) => done[i.id]).length;
-    $("tvCheckS").textContent = `${n} of ${all.length} done. Tick things off; it saves for both of you.`;
+    $("tvCheckS").textContent = `${n} of ${all.length} done. What you still need to do; ticks save for both of you.`;
     for (const g of c.groups) {
       const ul = el("ul", { class: "tv-check" });
       for (const it of g.items || []) {
@@ -302,36 +302,61 @@
     }
   }
 
-  /* booked trip summary from travel_config/trip (written by Claude; all text via textContent) */
-  function table(head, rows) {
-    return el("div", { class: "tv-tablewrap" }, el("table", { class: "tv-table" },
-      el("thead", {}, el("tr", {}, head.map((h) => el("th", { text: h })))),
-      el("tbody", {}, rows.map((r) => el("tr", {}, r.map((c) => el("td", {}, c)))))));
+  /* booked trip from travel_config/trip (written by Claude; all text via textContent, links only https) */
+  function flightCard(f) {
+    return el("div", { class: "tvx-flight" },
+      el("div", { class: "tvx-fl-top" }, el("span", { class: "tvx-tag", text: f.dir || "" }), el("span", { text: f.date || "" })),
+      el("div", { class: "tvx-fl-main" },
+        el("div", { class: "tvx-ap" }, el("b", { text: f.from || "" }), el("small", { text: f.fromName || "" }), el("span", { class: "tvx-time", text: f.dep || "" })),
+        el("div", { class: "tvx-fl-line" }, el("span", { text: "✈" }), el("small", { text: f.via ? "via " + f.via : "" })),
+        el("div", { class: "tvx-ap r" }, el("b", { text: f.to || "" }), el("small", { text: f.toName || "" }), el("span", { class: "tvx-time", text: (f.arr || "") }), el("small", { text: f.arrNote || "" }))),
+      el("div", { class: "tvx-fl-note", text: [f.airline, f.note].filter(Boolean).join(" · ") }));
   }
-  const two = (a, b) => [el("b", { text: a || "" }), b ? el("small", { text: b }) : null];
+  function stopCard(st, i) {
+    const card = el("article", { class: "tvx-stop", style: "--c:" + (/^#[0-9a-f]{3,8}$/i.test(st.color || "") ? st.color : "var(--cyan)") });
+    if (st.arrive) card.append(el("div", { class: "tvx-move" }, el("span", { class: "tvx-ic", text: st.arrive.icon || "→" }), el("span", { text: st.arrive.text || "" })));
+    const head = el("header", { class: "tvx-head" },
+      el("span", { class: "tvx-num", text: String(i + 1) }),
+      el("div", {}, el("h3", {}, st.city || "", el("span", { class: "tvx-jp", text: st.jp || "" })), el("div", { class: "tvx-dates", text: st.dates || "" })),
+      st.nights ? el("span", { class: "tvx-nights", text: st.nights + (st.nights > 1 ? " nights" : " night") }) : null);
+    card.append(head);
+    if (st.stay) {
+      const u = safe(st.stay.url);
+      card.append(el("div", { class: "tvx-stay" },
+        el("div", {}, u ? el("a", { href: u, target: "_blank", rel: "noopener", text: st.stay.name || "" }) : el("b", { text: st.stay.name || "" }),
+          el("small", { text: [st.stay.area, st.stay.room].filter(Boolean).join(" · ") })),
+        el("span", { class: "tvx-paid", text: "✓ Paid" + (st.stay.paid ? " " + st.stay.paid : "") })));
+    }
+    if ((st.todo || []).length) {
+      const ul = el("ul", { class: "tvx-todo" });
+      for (const t of st.todo) ul.append(el("li", {}, el("div", { class: "tvx-what" }, el("b", { text: t.what || "" }), t.where ? el("span", { class: "tvx-where", text: t.where }) : null), t.tip ? el("p", { text: t.tip }) : null));
+      card.append(el("div", { class: "tvx-sub", text: "Near your stay" }), ul);
+    }
+    return card;
+  }
   function renderTrip() {
     const box = $("tvTrip"); if (!box) return; box.replaceChildren();
     const t = S.trip;
     if (!t) { box.append(el("div", { class: "empty" }, el("strong", { text: S.db ? "Loading your trip" : "Open this page on claude.ai to see your trip" }))); return; }
     const b = t.budget || {};
     $("tvSumTotal").textContent = eur(b.total); $("tvSumTotalS").textContent = b.note || "all-in estimate";
-    $("tvSumFlight").textContent = eur(b.flight); $("tvSumStays").textContent = eur(b.stays);
+    $("tvSumFlight").textContent = eur(b.flight); $("tvSumStays").textContent = eur(b.stays); $("tvSumStaysS").textContent = b.staysSub || "5 stays, booked & paid"; $("tvSumFlightS").textContent = b.flightSub || "booked, per person"; if (b.paidSub) $("tvSumTotalS").textContent = b.note + " · " + b.paidSub;
     $("tvSumDays").textContent = t.days ? t.days + " days" : "–"; $("tvSumDaysS").textContent = t.dates || "";
     if (t.subtitle) $("tvTripS").textContent = t.subtitle;
-    const f = t.flight || {};
-    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Flight" }),
-      table(["", "When", "Route", "Details"], (f.legs || []).map((l) => [two(l.dir), two(l.when, l.arrive), two(l.route, l.via), el("span", { text: l.note || "" })]))),
-      f.note ? el("p", { class: "tv-note", text: f.note }) : null);
-    const link = (s) => safe(s.url) ? el("a", { href: safe(s.url), target: "_blank", rel: "noopener", text: s.name }) : el("b", { text: s.name || "" });
-    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Stays" }),
-      table(["City", "Dates", "Stay", "For 2", "Status"], (t.stays || []).map((s) => [two(s.city), two(s.dates, s.nights ? s.nights + (s.nights > 1 ? " nights" : " night") : ""), [link(s), el("small", { text: s.room || "" })], el("b", { text: eur(s.total) }), el("span", { text: s.status || "" })]))));
-    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Trains" }),
-      table(["Date", "Leg", "How", "Book", "p.p."], (t.legs || []).map((l) => [two(l.date), two(l.leg), el("span", { text: l.how || "" }), el("span", { text: l.book || "" }), el("span", { text: l.cost || "" })]))));
-    if ((t.passes || []).length) box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Rail passes" }),
-      table(["Pass", "For you?", "Why"], t.passes.map((p) => [two(p.name, p.price), el("b", { text: p.verdict || "" }), el("span", { text: p.why || "" })]))));
-    const SEGS = [["flight", "Flight"], ["stays", "Stays"], ["transport", "Trains"], ["food", "Food"], ["activities", "Activities"], ["local", "Local transport"]];
-    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Budget per person" }),
-      table(["Part", "€ p.p.", ""], SEGS.filter(([k]) => b[k] != null).map(([k, n]) => [el("span", { text: n }), el("b", { text: eur(b[k]) }), el("small", { text: (b.notes || {})[k] || "" })]).concat([[el("b", { text: "Total" }), el("b", { text: eur(b.total) }), el("small", { text: "" })]]))));
+    const fl = t.flights || [];
+    if (fl[0]) box.append(flightCard(fl[0]));
+    const line = el("div", { class: "tvx-line" });
+    (t.stops || []).forEach((st, i) => line.append(stopCard(st, i)));
+    box.append(line);
+    if (fl[1]) box.append(flightCard(fl[1]));
+    if (t.flightNote) box.append(el("p", { class: "tvx-foot", text: t.flightNote }));
+    const side = el("div", { class: "tvx-side" });
+    if ((t.trains || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "Shinkansen to reserve" }),
+      el("ul", { class: "tvx-trains" }, t.trains.map((r) => el("li", { class: r.hot ? "hot" : "" },
+        el("span", { class: "tvx-d", text: r.date || "" }), el("div", {}, el("b", { text: r.leg || "" }), el("small", { text: ["book " + (r.book || ""), r.site, r.cost].filter(Boolean).join(" · ") })))))));
+    if ((t.passes || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "Tickets you need" }),
+      el("ul", { class: "tvx-passes" }, t.passes.map((p) => el("li", {}, el("b", { text: p.name || "" }), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
+    box.append(side);
   }
 
   function renderAll() { renderTrip(); renderCheck(); renderTop(); renderReadouts(); renderTable(); renderFeed(); renderPackages(); renderRoutes(); renderLog(); }

@@ -168,7 +168,7 @@
         "pick": {
           "name": "plat hostel keikyu asakusa karin",
           "src": "expedia",
-          "total": 178,
+          "total": 192.79,
           "nightlyEur": 36,
           "score10": 8.7,
           "rating": 4.35,
@@ -177,7 +177,8 @@
           "beds": "double",
           "kind": "Small double room, shared shower and toilet; Asakusa, 5 min walk to Asakusa station (Ginza/Asakusa lines), only 1 left at this price",
           "url": "https://www.booking.com/hotel/jp/plat-hostel-keikyu.en-gb.html?checkin=2027-07-28&checkout=2027-08-02&group_adults=2&no_rooms=1",
-          "publicTotal": 189
+          "publicTotal": 189,
+          "paid": true
         }
       },
       "Koyasan": {
@@ -187,14 +188,15 @@
         "pick": {
           "name": "Kongo Sanmaiin (temple stay)",
           "src": "booking",
-          "total": 309,
+          "total": 309.6,
           "nightlyEur": 309,
           "score10": 8.0,
           "reviews": 339,
           "miles": 0.5,
           "beds": "futons",
           "kind": "Japanese-style triple room with private toilet, 3 futons, dinner + breakfast included, free cancellation until 25 Jul 2027, pay nothing until 23 Jul 2027",
-          "url": "https://www.booking.com/hotel/jp/kongo-sanmaiin.en-gb.html?checkin=2027-08-08&checkout=2027-08-09&group_adults=2&no_rooms=1"
+          "url": "https://www.booking.com/hotel/jp/kongo-sanmaiin.en-gb.html?checkin=2027-08-08&checkout=2027-08-09&group_adults=2&no_rooms=1",
+          "paid": true
         }
       },
       "Kanazawa": {
@@ -204,7 +206,7 @@
         "pick": {
           "name": "LINNAS Kanazawa",
           "src": "booking",
-          "total": 78,
+          "total": 77.09,
           "nightlyEur": 39,
           "score10": 8.7,
           "rating": 4.35,
@@ -212,7 +214,8 @@
           "miles": 0.7,
           "beds": "double",
           "kind": "Double room with shared bathroom; between the station and Omicho market/Higashi Chaya, guests 18+ only",
-          "url": "https://www.booking.com/hotel/jp/emblem-stay-kanazawa.en-gb.html?checkin=2027-08-02&checkout=2027-08-04&group_adults=2&no_rooms=1"
+          "url": "https://www.booking.com/hotel/jp/emblem-stay-kanazawa.en-gb.html?checkin=2027-08-02&checkout=2027-08-04&group_adults=2&no_rooms=1",
+          "paid": true
         }
       },
       "Kyoto": {
@@ -222,13 +225,14 @@
         "pick": {
           "name": "Fujitaya Kyoto",
           "src": "booking",
-          "total": 95,
+          "total": 104.35,
           "nightlyEur": 24,
           "score10": 8.4,
           "miles": 0.4,
           "beds": "twin",
           "kind": "Guest house, 2 separate beds, near JR Tambaguchi",
-          "url": "https://www.booking.com/hotel/jp/fujitaya-kyoto.en-gb.html?checkin=2027-08-04&checkout=2027-08-08&group_adults=2&no_rooms=1"
+          "url": "https://www.booking.com/hotel/jp/fujitaya-kyoto.en-gb.html?checkin=2027-08-04&checkout=2027-08-08&group_adults=2&no_rooms=1",
+          "paid": true
         }
       },
       "Osaka": {
@@ -238,14 +242,15 @@
         "pick": {
           "name": "Via Inn Shin-Osaka West",
           "src": "booking",
-          "total": 68,
+          "total": 74.67,
           "nightlyEur": 34,
           "score10": 7.8,
           "reviews": 1176,
           "miles": 2.2,
           "beds": "double",
           "kind": "Economy twin room, 2 single beds, non-smoking, free cancellation; next to Shin-Osaka station",
-          "url": "https://www.booking.com/hotel/jp/via-inn-shinosaka-west.en-gb.html?checkin=2027-08-09&checkout=2027-08-11&group_adults=2&no_rooms=1"
+          "url": "https://www.booking.com/hotel/jp/via-inn-shinosaka-west.en-gb.html?checkin=2027-08-09&checkout=2027-08-11&group_adults=2&no_rooms=1",
+          "paid": true
         }
       }
     }
