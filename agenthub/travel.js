@@ -329,8 +329,22 @@
     }
     if ((st.todo || []).length) {
       const ul = el("ul", { class: "tvx-todo" });
-      for (const t of st.todo) ul.append(el("li", {}, el("div", { class: "tvx-what" }, el("b", { text: t.what || "" }), t.where ? el("span", { class: "tvx-where", text: t.where }) : null), t.tip ? el("p", { text: t.tip }) : null));
+      for (const t of st.todo) ul.append(el("li", { class: t.mine ? "mine" : "" }, el("div", { class: "tvx-what" }, t.mine ? el("span", { class: "tvx-star", title: "From your Google Maps list", text: "★" }) : null, el("b", { text: t.what || "" }), t.where ? el("span", { class: "tvx-where", text: t.where }) : null), t.tip ? el("p", { text: t.tip }) : null));
       card.append(el("div", { class: "tvx-sub", text: "Near your stay" }), ul);
+    }
+    if ((st.days || []).length) {
+      card.append(el("div", { class: "tvx-sub", text: "Day plans" }));
+      for (const d of st.days) {
+        const det = el("details", { class: "tvx-day" },
+          el("summary", {}, el("span", { class: "tvx-d", text: d.day || "" }), el("b", { text: d.title || "" }), (d.mine || []).length ? el("span", { class: "tvx-star", title: "From your Google Maps list", text: "★" }) : null));
+        const ol = el("ol", { class: "tvx-steps" });
+        for (const [tm, x] of d.steps || []) ol.append(el("li", {}, el("span", { class: "tvx-t", text: tm || "" }), el("span", { text: x || "" })));
+        det.append(ol);
+        const facts = el("dl", { class: "tvx-facts" });
+        for (const [k, lab] of [["cost", "Cost"], ["bring", "Bring"], ["book", "Book"]]) if (d[k]) facts.append(el("div", {}, el("dt", { text: lab }), el("dd", { text: d[k] })));
+        det.append(facts);
+        card.append(det);
+      }
     }
     return card;
   }
@@ -356,6 +370,8 @@
         el("span", { class: "tvx-d", text: r.date || "" }), el("div", {}, el("b", { text: r.leg || "" }), el("small", { text: ["book " + (r.book || ""), r.site, r.cost].filter(Boolean).join(" · ") })))))));
     if ((t.passes || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "Tickets you need" }),
       el("ul", { class: "tvx-passes" }, t.passes.map((p) => el("li", {}, el("b", { text: p.name || "" }), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
+    if ((t.skipped || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "From your list, skipped" }),
+      el("ul", { class: "tvx-passes" }, t.skipped.map((p) => el("li", {}, el("b", { text: p.name || "" }), el("p", { text: p.why || "" }))))));
     box.append(side);
   }
 

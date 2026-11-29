@@ -111,3 +111,18 @@ ul.tv-check li.done label { color: var(--muted, #888); text-decoration: line-thr
   .tvx-stay { flex-direction: column; align-items: flex-start; }
   .tvx-line { padding-left: 16px; } .tvx-line::before { left: 4px; } .tvx-stop::before { left: -17px; width: 10px; height: 10px; }
 }
+.tvx-star { color: var(--amber); font-size: 13px; }
+.tvx-todo li.mine { border-color: rgba(255,179,74,.45); background: var(--amber-soft); }
+.tvx-day { border: 1px solid var(--line); border-radius: 10px; margin-top: 8px; background: var(--panel-2); }
+.tvx-day summary { cursor: pointer; display: flex; gap: 10px; align-items: center; padding: 9px 12px; list-style: none; }
+.tvx-day summary::-webkit-details-marker { display: none; }
+.tvx-day summary::after { content: "+"; margin-left: auto; color: var(--muted); font: 500 16px/1 var(--f-mono); }
+.tvx-day[open] summary::after { content: "–"; }
+.tvx-day summary .tvx-d { padding: 6px 8px; min-width: 84px; }
+.tvx-steps { list-style: none; margin: 0; padding: 2px 12px 4px; display: grid; gap: 7px; }
+.tvx-steps li { display: grid; grid-template-columns: 50px 1fr; gap: 10px; font-size: 13px; line-height: 1.45; }
+.tvx-t { font: 600 12px/1.6 var(--f-mono); color: var(--c); }
+.tvx-facts { margin: 6px 12px 12px; display: grid; gap: 6px; padding-top: 8px; border-top: 1px dashed var(--line); }
+.tvx-facts div { display: grid; grid-template-columns: 50px 1fr; gap: 10px; font-size: 12.5px; }
+.tvx-facts dt { font: 500 10.5px/1.7 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.tvx-facts dd { margin: 0; color: var(--fg); }
