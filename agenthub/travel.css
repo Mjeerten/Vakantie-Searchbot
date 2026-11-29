@@ -126,3 +126,17 @@ ul.tv-check li.done label { color: var(--muted, #888); text-decoration: line-thr
 .tvx-facts div { display: grid; grid-template-columns: 50px 1fr; gap: 10px; font-size: 12.5px; }
 .tvx-facts dt { font: 500 10.5px/1.7 var(--f-mono); letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .tvx-facts dd { margin: 0; color: var(--fg); }
+.tvx-glance summary { cursor: pointer; display: flex; gap: 10px; align-items: baseline; list-style: none; }
+.tvx-glance summary::-webkit-details-marker { display: none; }
+.tvx-glance summary h3 { margin: 0; }
+.tvx-glance summary small { color: var(--muted); font-size: 12px; }
+.tvx-glance > ul { list-style: none; margin: 10px 0 0; padding: 0; display: grid; gap: 0; }
+.tvx-glance > ul > li { display: grid; grid-template-columns: 110px 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.tvx-gd { border-left: 3px solid var(--c); padding-left: 9px; display: grid; gap: 2px; align-self: start; }
+.tvx-gd b { font: 600 12.5px/1.2 var(--f-mono); }
+.tvx-gd span { font-size: 12px; color: var(--c); }
+.tvx-main { font-weight: 600; font-size: 13.5px; }
+.tvx-extra { list-style: none; margin: 4px 0 0; padding: 0; display: grid; gap: 3px; }
+.tvx-extra li { font-size: 12.5px; color: var(--muted); padding-left: 16px; position: relative; }
+.tvx-extra li::before { content: "☾"; position: absolute; left: 0; color: var(--dim); }
+@media (max-width: 560px) { .tvx-glance > ul > li { grid-template-columns: 1fr; gap: 6px; } }

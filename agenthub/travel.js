@@ -359,6 +359,15 @@
     if (t.subtitle) $("tvTripS").textContent = t.subtitle;
     const fl = t.flights || [];
     if (fl[0]) box.append(flightCard(fl[0]));
+    if ((t.glance || []).length) {
+      const g = el("details", { class: "tvx-box tvx-glance", open: true }, el("summary", {}, el("h3", { text: "Day by day" }), el("small", { text: "one big thing + something for the evening" })));
+      if (t.glanceNote) g.append(el("p", { class: "tvx-fl-note", text: t.glanceNote }));
+      const ul = el("ul", {});
+      for (const d of t.glance) ul.append(el("li", { style: "--c:" + (/^#[0-9a-f]{3,8}$/i.test(d.color || "") ? d.color : "var(--cyan)") },
+        el("div", { class: "tvx-gd" }, el("b", { text: d.date || "" }), el("span", { text: d.city || "" })),
+        el("div", {}, el("div", { class: "tvx-main", text: d.main || "" }), el("ul", { class: "tvx-extra" }, (d.extra || []).map((x) => el("li", { text: x }))))));
+      g.append(ul); box.append(g);
+    }
     const line = el("div", { class: "tvx-line" });
     (t.stops || []).forEach((st, i) => line.append(stopCard(st, i)));
     box.append(line);
