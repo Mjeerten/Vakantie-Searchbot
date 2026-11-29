@@ -19,7 +19,7 @@
   const when = (iso) => { if (!iso) return "never"; const d = new Date(iso); if (isNaN(d)) return "–"; const t = d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }); return d.toDateString() === new Date().toDateString() ? "today " + t : d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) + " " + t; };
   let toastT; const toast = (t) => { const e = $("tvToast"); e.textContent = t; e.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => e.hidden = true, 2600); };
 
-  const S = { db: null, check: null, cfg: null, cfgVer: 0, trips: [], plans: [], pkgs: [], runs: [], connected: false };
+  const S = { db: null, trip: null, check: null, cfg: null, cfgVer: 0, trips: [], plans: [], pkgs: [], runs: [], connected: false };
   const SEG = [["flight", "Flight", "var(--amber)"], ["bag", "Bag", "var(--dim)"], ["stays", "Stays", "var(--cyan)"], ["transport", "Trains", "#b394ff"], ["food", "Food", "var(--good)"], ["activities", "Activities", "#ff7eb6"], ["local", "Local transport", "var(--muted)"]];
   const INTERESTS = [["city", "City, food & nightlife"], ["culture", "Culture & temples"], ["nature", "Nature & views"], ["beach", "Beach & relaxing"]];
   const COUNTRIES = ["Japan", "China", "Vietnam", "Thailand", "Zuid-Korea"];
@@ -302,7 +302,39 @@
     }
   }
 
-  function renderAll() { renderCheck(); renderTop(); renderReadouts(); renderTable(); renderFeed(); renderPackages(); renderRoutes(); renderLog(); }
+  /* booked trip summary from travel_config/trip (written by Claude; all text via textContent) */
+  function table(head, rows) {
+    return el("div", { class: "tv-tablewrap" }, el("table", { class: "tv-table" },
+      el("thead", {}, el("tr", {}, head.map((h) => el("th", { text: h })))),
+      el("tbody", {}, rows.map((r) => el("tr", {}, r.map((c) => el("td", {}, c)))))));
+  }
+  const two = (a, b) => [el("b", { text: a || "" }), b ? el("small", { text: b }) : null];
+  function renderTrip() {
+    const box = $("tvTrip"); if (!box) return; box.replaceChildren();
+    const t = S.trip;
+    if (!t) { box.append(el("div", { class: "empty" }, el("strong", { text: S.db ? "Loading your trip" : "Open this page on claude.ai to see your trip" }))); return; }
+    const b = t.budget || {};
+    $("tvSumTotal").textContent = eur(b.total); $("tvSumTotalS").textContent = b.note || "all-in estimate";
+    $("tvSumFlight").textContent = eur(b.flight); $("tvSumStays").textContent = eur(b.stays);
+    $("tvSumDays").textContent = t.days ? t.days + " days" : "–"; $("tvSumDaysS").textContent = t.dates || "";
+    if (t.subtitle) $("tvTripS").textContent = t.subtitle;
+    const f = t.flight || {};
+    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Flight" }),
+      table(["", "When", "Route", "Details"], (f.legs || []).map((l) => [two(l.dir), two(l.when, l.arrive), two(l.route, l.via), el("span", { text: l.note || "" })]))),
+      f.note ? el("p", { class: "tv-note", text: f.note }) : null);
+    const link = (s) => safe(s.url) ? el("a", { href: safe(s.url), target: "_blank", rel: "noopener", text: s.name }) : el("b", { text: s.name || "" });
+    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Stays" }),
+      table(["City", "Dates", "Stay", "For 2", "Status"], (t.stays || []).map((s) => [two(s.city), two(s.dates, s.nights ? s.nights + (s.nights > 1 ? " nights" : " night") : ""), [link(s), el("small", { text: s.room || "" })], el("b", { text: eur(s.total) }), el("span", { text: s.status || "" })]))));
+    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Trains" }),
+      table(["Date", "Leg", "How", "Book", "p.p."], (t.legs || []).map((l) => [two(l.date), two(l.leg), el("span", { text: l.how || "" }), el("span", { text: l.book || "" }), el("span", { text: l.cost || "" })]))));
+    if ((t.passes || []).length) box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Rail passes" }),
+      table(["Pass", "For you?", "Why"], t.passes.map((p) => [two(p.name, p.price), el("b", { text: p.verdict || "" }), el("span", { text: p.why || "" })]))));
+    const SEGS = [["flight", "Flight"], ["stays", "Stays"], ["transport", "Trains"], ["food", "Food"], ["activities", "Activities"], ["local", "Local transport"]];
+    box.append(el("div", { class: "tv-check-g" }, el("h3", { text: "Budget per person" }),
+      table(["Part", "€ p.p.", ""], SEGS.filter(([k]) => b[k] != null).map(([k, n]) => [el("span", { text: n }), el("b", { text: eur(b[k]) }), el("small", { text: (b.notes || {})[k] || "" })]).concat([[el("b", { text: "Total" }), el("b", { text: eur(b.total) }), el("small", { text: "" })]]))));
+  }
+
+  function renderAll() { renderTrip(); renderCheck(); renderTop(); renderReadouts(); renderTable(); renderFeed(); renderPackages(); renderRoutes(); renderLog(); }
 
   /* ---------- settings drawer ---------- */
   function checks(boxId, options, selected, lab = (x) => x) {
@@ -371,6 +403,7 @@
     const rows = (q) => q.docs.map((d) => ({ id: d.id, ...d.data() }));
     const timer = setTimeout(() => { if (!S.connected) { $("tvDbState").textContent = "Not reachable yet"; } }, 10000);
     db.doc("travel_config/settings").onSnapshot((d) => { S.cfg = d.exists ? d.data() : null; if (!d.metadata.fromCache) { S.connected = true; clearTimeout(timer); } renderAll(); }, () => { clearTimeout(timer); renderAll(); });
+    db.doc("travel_config/trip").onSnapshot((d) => { S.trip = d.exists ? d.data() : null; renderTrip(); }, () => {});
     db.doc("travel_config/checklist").onSnapshot((d) => { S.check = d.exists ? d.data() : null; renderCheck(); }, () => {});
     db.collection("travel_trips").onSnapshot((q) => { S.trips = rows(q).map((t) => ({ planId: t.id, ...t })); renderAll(); }, () => {});
     db.collection("travel_plans").onSnapshot((q) => { S.plans = rows(q); renderAll(); }, () => {});

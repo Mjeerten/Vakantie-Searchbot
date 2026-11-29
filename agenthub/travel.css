@@ -54,3 +54,7 @@ ul.tv-check { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; 
 ul.tv-check li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; align-items: start; font-size: 13px; line-height: 1.45; }
 ul.tv-check input { margin: 2px 0 0; width: 16px; height: 16px; accent-color: var(--cyan, auto); }
 ul.tv-check li.done label { color: var(--muted, #888); text-decoration: line-through; }
+#tvTrip { display: grid; gap: 18px; }
+#tvTrip .tv-table a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+#tvTrip .tv-table td:nth-child(2) { white-space: normal; }
+.tv-note { color: var(--muted); font-size: 13px; margin: 6px 0 0; }

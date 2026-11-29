@@ -305,23 +305,26 @@
     </div>
     <div class="sysline" aria-live="polite">
       <span><span class="led" id="tvLed"></span><span id="tvDbState">Connecting</span></span>
-      <span>Window <b id="tvWindow">–</b></span>
-      <span>Last search <b id="tvLast">–</b></span>
-      <span>Next search <b id="tvNext">–</b></span>
+      <span>Status <b>Booked · search bot off</b></span>
     </div>
-    <div class="tools" style="display:flex;gap:8px">
-      <button class="btn sm" type="button" id="tvSettingsBtn" disabled>Settings</button>
-      <button class="btn primary sm" type="button" id="tvRunBtn" disabled>Search now</button>
-    </div>
+    <div hidden><b id="tvWindow"></b><b id="tvLast"></b><b id="tvNext"></b><button type="button" id="tvSettingsBtn" disabled></button><button type="button" id="tvRunBtn" disabled></button></div>
   </div>
 </header>
 
 <main class="wrap">
   <section class="readouts" aria-label="Summary">
-    <div class="readout hot"><div class="k">Best trip · per person</div><div class="v" id="tvBest">–</div><div class="s" id="tvBestS">Waiting for the first search</div></div>
-    <div class="readout good"><div class="k">Budget · per person</div><div class="v" id="tvBudget">–</div><div class="s" id="tvBudgetS">flights, stays, trains, food, activities</div></div>
-    <div class="readout"><div class="k">Cheapest flight</div><div class="v" id="tvFlight">–</div><div class="s" id="tvFlightS">return, per person</div></div>
-    <div class="readout"><div class="k">Routes tested</div><div class="v" id="tvRoutes">0</div><div class="s" id="tvRoutesS">picked by Atlas from your wishes</div></div>
+    <div class="readout hot"><div class="k">Trip · per person</div><div class="v" id="tvSumTotal">–</div><div class="s" id="tvSumTotalS">all-in estimate</div></div>
+    <div class="readout good"><div class="k">Flight</div><div class="v" id="tvSumFlight">–</div><div class="s" id="tvSumFlightS">booked, per person</div></div>
+    <div class="readout"><div class="k">Stays</div><div class="v" id="tvSumStays">–</div><div class="s" id="tvSumStaysS">5 booked, per person</div></div>
+    <div class="readout"><div class="k">Trip</div><div class="v" id="tvSumDays">–</div><div class="s" id="tvSumDaysS">dates</div></div>
+  </section>
+
+  <section class="section" aria-labelledby="tvhTrip">
+    <div class="shead">
+      <h2 id="tvhTrip">Your trip</h2>
+      <p id="tvTripS">The golden route as you booked it.</p>
+    </div>
+    <div id="tvTrip"></div>
   </section>
 
   <section class="section" aria-labelledby="tvhCheck">
@@ -331,6 +334,17 @@
     </div>
     <div id="tvCheck"></div>
   </section>
+
+  <div hidden>
+
+  <section class="readouts" aria-label="Summary">
+    <div class="readout hot"><div class="k">Best trip · per person</div><div class="v" id="tvBest">–</div><div class="s" id="tvBestS">Waiting for the first search</div></div>
+    <div class="readout good"><div class="k">Budget · per person</div><div class="v" id="tvBudget">–</div><div class="s" id="tvBudgetS">flights, stays, trains, food, activities</div></div>
+    <div class="readout"><div class="k">Cheapest flight</div><div class="v" id="tvFlight">–</div><div class="s" id="tvFlightS">return, per person</div></div>
+    <div class="readout"><div class="k">Routes tested</div><div class="v" id="tvRoutes">0</div><div class="s" id="tvRoutesS">picked by Atlas from your wishes</div></div>
+  </section>
+
+
 
   <section class="section" aria-labelledby="tvhAll">
     <div class="shead">
@@ -371,6 +385,7 @@
     </div>
     <div id="tvLogWrap"></div>
   </section>
+  </div>
 </main>
 
 <div class="scrim" id="tvScrim" hidden></div>
