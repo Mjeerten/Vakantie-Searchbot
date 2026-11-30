@@ -379,6 +379,8 @@
         el("span", { class: "tvx-d", text: r.date || "" }), el("div", {}, el("b", { text: r.leg || "" }), el("small", { text: ["book " + (r.book || ""), r.site, r.cost].filter(Boolean).join(" · ") })))))));
     if ((t.passes || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "Tickets you need" }),
       el("ul", { class: "tvx-passes" }, t.passes.map((p) => el("li", {}, el("b", { text: p.name || "" }), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
+    for (const bx of t.boxes || []) side.append(el("div", { class: "tvx-box" }, el("h3", { text: bx.title || "" }),
+      el("ul", { class: "tvx-passes" }, (bx.items || []).map((p) => el("li", {}, el("b", { text: p.name || "" }), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
     if ((t.skipped || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "From your list, skipped" }),
       el("ul", { class: "tvx-passes" }, t.skipped.map((p) => el("li", {}, el("b", { text: p.name || "" }), el("p", { text: p.why || "" }))))));
     box.append(side);
