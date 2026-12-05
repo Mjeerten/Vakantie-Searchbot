@@ -6,6 +6,7 @@
 <Style id="Kyoto"><IconStyle><color>ff3cb44b</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Style id="Koyasan"><IconStyle><color>ffb48246</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Style id="Osaka"><IconStyle><color>ffd030f0</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="Maybe"><IconStyle><color>ff9e9e9e</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Folder><name>Stays</name>
 <Placemark><name>28 Jul–2 Aug · plat hostel keikyu asakusa karin</name><description>28 Jul–2 Aug. Your Tokyo stay (paid) (pin is approximate; use the search link)
 https://www.google.com/maps/search/?api=1&amp;query=plat%20hostel%20keikyu%20asakusa%20karin%20Japan</description><styleUrl>#Stays</styleUrl><Point><coordinates>139.7903704,35.7133714,0</coordinates></Point></Placemark>
@@ -171,5 +172,13 @@ https://www.google.com/maps/search/?api=1&amp;query=Osaka%20Castle%20Osaka</desc
 https://www.google.com/maps/search/?api=1&amp;query=Kuromon%20Market%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5069795,34.6653277,0</coordinates></Point></Placemark>
 <Placemark><name>11 Aug · Shin-Osaka Station</name><description>11 Aug. Shinkansen ~17:00
 https://www.google.com/maps/search/?api=1&amp;query=Shin-Osaka%20Station%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.4985436,34.7328955,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Maybe</name>
+<Placemark><name>Kyoto (any day) · ★ ZEN Chopsticks workshop</name><description>Kyoto (any day). Maybe: make your own chopsticks, ~£38 p.p. per the video (check the current price) (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=ZEN%20Chopsticks%20workshop%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.775,35.0037,0</coordinates></Point></Placemark>
+<Placemark><name>Kyoto (any day) · ★ Maikoya Nishiki (kimono tea ceremony)</name><description>Kyoto (any day). Maybe: tea ceremony in a kimono, paid (check price and book ahead) (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=Maikoya%20Nishiki%20%28kimono%20tea%20ceremony%29%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.764,35.005,0</coordinates></Point></Placemark>
+<Placemark><name>Osaka (half day) · ★ Katsuo-ji (daruma temple)</name><description>Osaka (half day). Maybe: daruma temple with the 6-stamp postcard. Half day from Osaka (Minoh-Kayano + bus); entry paid
+https://www.google.com/maps/search/?api=1&amp;query=Katsuo-ji%20%28daruma%20temple%29%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.4923,34.8656,0</coordinates></Point></Placemark>
 </Folder>
 </Document></kml>

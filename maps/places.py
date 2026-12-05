@@ -77,4 +77,7 @@ P = [
 ("Osaka","11 Aug","Osaka Castle","Osaka Castle","",0),
 ("Osaka","11 Aug","Kuromon Market","Kuromon Market","",0),
 ("Osaka","11 Aug","Shin-Osaka Station","Shin-Osaka Station","Shinkansen ~17:00",0),
+("Maybe","Kyoto (any day)","ZEN Chopsticks workshop","ZEN Chopsticks Gion","Maybe: make your own chopsticks, ~£38 p.p. per the video (check the current price)",1),
+("Maybe","Kyoto (any day)","Maikoya Nishiki (kimono tea ceremony)","Maikoya Nishiki","Maybe: tea ceremony in a kimono, paid (check price and book ahead)",1),
+("Maybe","Osaka (half day)","Katsuo-ji (daruma temple)","勝尾寺","Maybe: daruma temple with the 6-stamp postcard. Half day from Osaka (Minoh-Kayano + bus); entry paid",1),
 ]
