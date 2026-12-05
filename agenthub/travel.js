@@ -15,6 +15,12 @@
   };
   const eur = (n) => (n == null || isNaN(n)) ? "–" : "€" + Math.round(n).toLocaleString("en-GB");
   const safe = (u) => (typeof u === "string" && u.startsWith("https://")) ? u : null;
+  const boxName = (p) => {
+    const f = (typeof p.file === "string" && /^[\w.-]+\.kml$/.test(p.file)) ? p.file : null, u = safe(p.url);
+    if (f) return el("a", { href: f, download: f, class: "tvx-dl" }, el("b", { text: p.name || "" }));
+    if (u) return el("a", { href: u, target: "_blank", rel: "noopener" }, el("b", { text: p.name || "" }));
+    return el("b", { text: p.name || "" });
+  };
   const day = (d) => d ? new Date(d.slice(0, 10) + "T12:00:00").toLocaleDateString("en-GB", { day: "numeric", month: "short" }) : "";
   const when = (iso) => { if (!iso) return "never"; const d = new Date(iso); if (isNaN(d)) return "–"; const t = d.toLocaleTimeString([], { hour: "2-digit", minute: "2-digit" }); return d.toDateString() === new Date().toDateString() ? "today " + t : d.toLocaleDateString("en-GB", { weekday: "short", day: "numeric", month: "short" }) + " " + t; };
   let toastT; const toast = (t) => { const e = $("tvToast"); e.textContent = t; e.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => e.hidden = true, 2600); };
@@ -378,9 +384,9 @@
       el("ul", { class: "tvx-trains" }, t.trains.map((r) => el("li", { class: r.hot ? "hot" : "" },
         el("span", { class: "tvx-d", text: r.date || "" }), el("div", {}, el("b", { text: r.leg || "" }), el("small", { text: ["book " + (r.book || ""), r.site, r.cost].filter(Boolean).join(" · ") })))))));
     if ((t.passes || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "Tickets you need" }),
-      el("ul", { class: "tvx-passes" }, t.passes.map((p) => el("li", {}, el("b", { text: p.name || "" }), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
+      el("ul", { class: "tvx-passes" }, t.passes.map((p) => el("li", {}, boxName(p), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
     for (const bx of t.boxes || []) side.append(el("div", { class: "tvx-box" }, el("h3", { text: bx.title || "" }),
-      el("ul", { class: "tvx-passes" }, (bx.items || []).map((p) => el("li", {}, el("b", { text: p.name || "" }), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
+      el("ul", { class: "tvx-passes" }, (bx.items || []).map((p) => el("li", {}, boxName(p), el("span", { class: "tvx-where", text: p.when || "" }), el("p", { text: p.why || "" }))))));
     if ((t.skipped || []).length) side.append(el("div", { class: "tvx-box" }, el("h3", { text: "From your list, skipped" }),
       el("ul", { class: "tvx-passes" }, t.skipped.map((p) => el("li", {}, el("b", { text: p.name || "" }), el("p", { text: p.why || "" }))))));
     box.append(side);
