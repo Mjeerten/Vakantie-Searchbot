@@ -39,7 +39,7 @@ Maak eerst deze 6 lijsten aan, privé, met precies deze namen:
 | 10 | Shibuya Parco rooftop, Tokyo | 29 Jul · Free rooftop |
 | 11 | Gotokuji Temple, Setagaya | ★ 29 Jul · free, hundreds of maneki-neko. Optional morning before Harajuku |
 | 12 | Tobu Asakusa Station, Tokyo | 30 Jul · Train to Nikko |
-| 13 | Nikko Toshogu, Tokyo | 30 Jul · Day trip |
+| 13 | Nikko Toshogu, Nikko | 30 Jul · Day trip |
 | 14 | Tsukiji Outer Market, Tokyo | ★ 31 Jul · free to walk, street-food breakfast (go ~08:00) |
 | 15 | Yakiniku Inoue Ginza (1-6-6 Ginza) | ★ 31 Jul · wagyu hitsumabushi lunch ¥2,400, 11:00–15:00. Reserve via their Instagram |
 | 16 | teamLab Planets, Tokyo | 31 Jul · Book ahead |
@@ -116,7 +116,7 @@ Maak eerst deze 6 lijsten aan, privé, met precies deze namen:
 | 4 | Glico Sign, Dotonbori | 9 Aug |
 | 5 | Hozenji Yokocho, Osaka | 9 Aug |
 | 6 | Manpukuya Namba まんぷく屋 難波店 | ★ 9 Aug · all-you-can-eat izakaya + DIY takoyaki from ¥2,500 (online booking only for that price) |
-| 7 | Himeji Castle, Osaka | 10 Aug |
+| 7 | Himeji Castle, Himeji | 10 Aug |
 | 8 | Tenku no Noen, Osaka Station City | 10 Aug · Free view |
 | 9 | Yakiniku Club Umeda 焼肉クラブ 梅田 | ★ 10 Aug · all-you-can-eat wagyu, 147 items ¥4,980. Weekdays from 16:00; reserve via Tabelog |
 | 10 | Shinsekai, Osaka | 10 Aug |
