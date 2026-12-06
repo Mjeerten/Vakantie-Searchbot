@@ -7,6 +7,7 @@
 <Style id="Koyasan"><IconStyle><color>ffb48246</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Style id="Osaka"><IconStyle><color>ffd030f0</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Style id="Maybe"><IconStyle><color>ff9e9e9e</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
+<Style id="Not planned"><IconStyle><color>ff5a5a5a</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
 <Folder><name>Stays</name>
 <Placemark><name>28 Jul–2 Aug · plat hostel keikyu asakusa karin</name><description>28 Jul–2 Aug. Your Tokyo stay (paid) (pin is approximate; use the search link)
 https://www.google.com/maps/search/?api=1&amp;query=plat%20hostel%20keikyu%20asakusa%20karin%20Japan</description><styleUrl>#Stays</styleUrl><Point><coordinates>139.7903704,35.7133714,0</coordinates></Point></Placemark>
@@ -130,6 +131,10 @@ https://www.google.com/maps/search/?api=1&amp;query=Nishiki%20Market%20Kyoto</de
 https://www.google.com/maps/search/?api=1&amp;query=Ippodo%20Tea%20main%20store%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7673552,35.0144633,0</coordinates></Point></Placemark>
 <Placemark><name>7 Aug · Nara Park (option)</name><description>7 Aug. Half day option
 https://www.google.com/maps/search/?api=1&amp;query=Nara%20Park%20%28option%29%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.8545975,34.6829008,0</coordinates></Point></Placemark>
+<Placemark><name>5 Aug · ★ Adashino Nenbutsu-ji</name><description>5 Aug. From your saved list: 8,000 stone statues, 5 min from Otagi Nenbutsu-ji (entry ~¥500)
+https://www.google.com/maps/search/?api=1&amp;query=Adashino%20Nenbutsu-ji%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6656131,35.0269596,0</coordinates></Point></Placemark>
+<Placemark><name>5 Aug · ★ Matsuo-taisha (optional)</name><description>5 Aug. From your saved list: shrine south of Arashiyama, optional end of the day
+https://www.google.com/maps/search/?api=1&amp;query=Matsuo-taisha%20%28optional%29%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6849591,34.9999247,0</coordinates></Point></Placemark>
 </Folder>
 <Folder><name>Koyasan</name>
 <Placemark><name>8 Aug · Nankai Namba Station</name><description>8 Aug. Buy the Koyasan World Heritage Ticket here
@@ -180,5 +185,13 @@ https://www.google.com/maps/search/?api=1&amp;query=ZEN%20Chopsticks%20workshop%
 https://www.google.com/maps/search/?api=1&amp;query=Maikoya%20Nishiki%20%28kimono%20tea%20ceremony%29%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.764,35.005,0</coordinates></Point></Placemark>
 <Placemark><name>Osaka (half day) · ★ Katsuo-ji (daruma temple)</name><description>Osaka (half day). Maybe: daruma temple with the 6-stamp postcard. Half day from Osaka (Minoh-Kayano + bus); entry paid
 https://www.google.com/maps/search/?api=1&amp;query=Katsuo-ji%20%28daruma%20temple%29%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.4923,34.8656,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>Not planned</name>
+<Placemark><name>saved list · ★ Kiyosu Castle</name><description>saved list. From your saved list; not on your route (near Nagoya)
+https://www.google.com/maps/search/?api=1&amp;query=Kiyosu%20Castle%20Japan</description><styleUrl>#Not planned</styleUrl><Point><coordinates>136.8435922,35.2165651,0</coordinates></Point></Placemark>
+<Placemark><name>saved list · ★ Kyoto City Rakusai Bamboo Park</name><description>saved list. From your saved list; skipped, Arashiyama bamboo is on 5 Aug
+https://www.google.com/maps/search/?api=1&amp;query=Kyoto%20City%20Rakusai%20Bamboo%20Park%20Japan</description><styleUrl>#Not planned</styleUrl><Point><coordinates>135.6871176,34.9592451,0</coordinates></Point></Placemark>
+<Placemark><name>saved list · ★ Izu Panorama Park</name><description>saved list. From your saved list; not on your route (Izu peninsula)
+https://www.google.com/maps/search/?api=1&amp;query=Izu%20Panorama%20Park%20Japan</description><styleUrl>#Not planned</styleUrl><Point><coordinates>138.92843209999998,35.026650599999996,0</coordinates></Point></Placemark>
 </Folder>
 </Document></kml>

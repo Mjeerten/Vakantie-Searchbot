@@ -80,4 +80,9 @@ P = [
 ("Maybe","Kyoto (any day)","ZEN Chopsticks workshop","ZEN Chopsticks Gion","Maybe: make your own chopsticks, ~£38 p.p. per the video (check the current price)",1),
 ("Maybe","Kyoto (any day)","Maikoya Nishiki (kimono tea ceremony)","Maikoya Nishiki","Maybe: tea ceremony in a kimono, paid (check price and book ahead)",1),
 ("Maybe","Osaka (half day)","Katsuo-ji (daruma temple)","勝尾寺","Maybe: daruma temple with the 6-stamp postcard. Half day from Osaka (Minoh-Kayano + bus); entry paid",1),
+("Kyoto","5 Aug","Adashino Nenbutsu-ji","LIST:Adashino Nenbutsu-ji","From your saved list: 8,000 stone statues, 5 min from Otagi Nenbutsu-ji (entry ~¥500)",1),
+("Kyoto","5 Aug","Matsuo-taisha (optional)","LIST:Matsunoo-taisha (Matsuo-taisha) Shrine","From your saved list: shrine south of Arashiyama, optional end of the day",1),
+("Not planned","saved list","Kiyosu Castle","LIST:Kiyosu Castle","From your saved list; not on your route (near Nagoya)",1),
+("Not planned","saved list","Kyoto City Rakusai Bamboo Park","LIST:Kyoto City Rakusai Bamboo Park","From your saved list; skipped, Arashiyama bamboo is on 5 Aug",1),
+("Not planned","saved list","Izu Panorama Park","LIST:Izu Panorama Park","From your saved list; not on your route (Izu peninsula)",1),
 ]
