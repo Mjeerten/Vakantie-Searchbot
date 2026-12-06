@@ -1,197 +1,200 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>Japan trip 2027</name>
-<Style id="Stays"><IconStyle><color>ff0000ff</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Style id="Tokyo"><IconStyle><color>ff2f6bff</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Style id="Kanazawa"><IconStyle><color>ff00a5ff</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Style id="Kyoto"><IconStyle><color>ff3cb44b</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Style id="Koyasan"><IconStyle><color>ffb48246</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Style id="Osaka"><IconStyle><color>ffd030f0</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Style id="Maybe"><IconStyle><color>ff9e9e9e</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Style id="Not planned"><IconStyle><color>ff5a5a5a</color><Icon><href>http://maps.google.com/mapfiles/kml/paddle/wht-blank.png</href></Icon></IconStyle></Style>
-<Folder><name>Stays</name>
-<Placemark><name>28 Jul–2 Aug · plat hostel keikyu asakusa karin</name><description>28 Jul–2 Aug. Your Tokyo stay (paid) (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=plat%20hostel%20keikyu%20asakusa%20karin%20Japan</description><styleUrl>#Stays</styleUrl><Point><coordinates>139.7903704,35.7133714,0</coordinates></Point></Placemark>
-<Placemark><name>2–4 Aug · LINNAS Kanazawa</name><description>2–4 Aug. Your Kanazawa stay (paid)
-https://www.google.com/maps/search/?api=1&amp;query=LINNAS%20Kanazawa%20Japan</description><styleUrl>#Stays</styleUrl><Point><coordinates>136.6598154,36.5707365,0</coordinates></Point></Placemark>
-<Placemark><name>4–8 Aug · Fujitaya (JR Tambaguchi)</name><description>4–8 Aug. Your Kyoto stay (paid), next to JR Tambaguchi (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=Fujitaya%20%28JR%20Tambaguchi%29%20Japan</description><styleUrl>#Stays</styleUrl><Point><coordinates>135.7423944,34.9957017,0</coordinates></Point></Placemark>
-<Placemark><name>8–9 Aug · Kongo Sanmaiin</name><description>8–9 Aug. Your temple stay (paid)
-https://www.google.com/maps/search/?api=1&amp;query=Kongo%20Sanmaiin%20Japan</description><styleUrl>#Stays</styleUrl><Point><coordinates>135.5869835,34.2101236,0</coordinates></Point></Placemark>
-<Placemark><name>9–11 Aug · Via Inn Shin-Osaka West</name><description>9–11 Aug. Your Osaka stay (paid)
-https://www.google.com/maps/search/?api=1&amp;query=Via%20Inn%20Shin-Osaka%20West%20Japan</description><styleUrl>#Stays</styleUrl><Point><coordinates>135.4965054,34.7351669,0</coordinates></Point></Placemark>
+<Style id="c0"><IconStyle><color>ff0000ff</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/lodging.png</href></Icon></IconStyle></Style>
+<Style id="c1"><IconStyle><color>ff1400e6</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/star.png</href></Icon></IconStyle></Style>
+<Style id="c2"><IconStyle><color>ff0080ff</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/dining.png</href></Icon></IconStyle></Style>
+<Style id="c3"><IconStyle><color>ffd0309c</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/camera.png</href></Icon></IconStyle></Style>
+<Style id="c4"><IconStyle><color>ff3cb44b</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/parks.png</href></Icon></IconStyle></Style>
+<Style id="c5"><IconStyle><color>ff13458b</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/arts.png</href></Icon></IconStyle></Style>
+<Style id="c6"><IconStyle><color>ff00d7ff</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/shopping.png</href></Icon></IconStyle></Style>
+<Style id="c7"><IconStyle><color>ffffff00</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/play.png</href></Icon></IconStyle></Style>
+<Style id="c8"><IconStyle><color>ff808080</color><scale>1.1</scale><Icon><href>http://maps.google.com/mapfiles/kml/shapes/rail.png</href></Icon></IconStyle></Style>
+<Folder><name>🛏️ Stay</name>
+<Placemark><name>🛏️ 28 Jul–2 Aug · plat hostel keikyu asakusa karin</name><description>28 Jul–2 Aug. Your Tokyo stay (paid) (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=plat%20hostel%20keikyu%20asakusa%20karin%20Japan</description><styleUrl>#c0</styleUrl><ExtendedData><Data name="Category"><value>Stay</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>28 Jul–2 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7903704,35.7133714,0</coordinates></Point></Placemark>
+<Placemark><name>🛏️ 2–4 Aug · LINNAS Kanazawa</name><description>2–4 Aug. Your Kanazawa stay (paid)
+https://www.google.com/maps/search/?api=1&amp;query=LINNAS%20Kanazawa%20Japan</description><styleUrl>#c0</styleUrl><ExtendedData><Data name="Category"><value>Stay</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>2–4 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.6598154,36.5707365,0</coordinates></Point></Placemark>
+<Placemark><name>🛏️ 4–8 Aug · Fujitaya (JR Tambaguchi)</name><description>4–8 Aug. Your Kyoto stay (paid), next to JR Tambaguchi (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=Fujitaya%20%28JR%20Tambaguchi%29%20Japan</description><styleUrl>#c0</styleUrl><ExtendedData><Data name="Category"><value>Stay</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>4–8 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7423944,34.9957017,0</coordinates></Point></Placemark>
+<Placemark><name>🛏️ 8–9 Aug · Kongo Sanmaiin</name><description>8–9 Aug. Your temple stay (paid)
+https://www.google.com/maps/search/?api=1&amp;query=Kongo%20Sanmaiin%20Japan</description><styleUrl>#c0</styleUrl><ExtendedData><Data name="Category"><value>Stay</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>8–9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5869835,34.2101236,0</coordinates></Point></Placemark>
+<Placemark><name>🛏️ 9–11 Aug · Via Inn Shin-Osaka West</name><description>9–11 Aug. Your Osaka stay (paid)
+https://www.google.com/maps/search/?api=1&amp;query=Via%20Inn%20Shin-Osaka%20West%20Japan</description><styleUrl>#c0</styleUrl><ExtendedData><Data name="Category"><value>Stay</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>9–11 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.4965054,34.7351669,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>Tokyo</name>
-<Placemark><name>28 Jul · Senso-ji</name><description>28 Jul. Free. Arrival morning; also lovely lit up at night
-https://www.google.com/maps/search/?api=1&amp;query=Senso-ji%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7955265,35.7134032,0</coordinates></Point></Placemark>
-<Placemark><name>28 Jul · Asakusa Culture Tourist Info Center (8F)</name><description>28 Jul. Free view over Senso-ji and Skytree
-https://www.google.com/maps/search/?api=1&amp;query=Asakusa%20Culture%20Tourist%20Info%20Center%20%288F%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7965189,35.7106419,0</coordinates></Point></Placemark>
-<Placemark><name>28 Jul · ★ Kappabashi kitchen street</name><description>28 Jul. From TikTok: engraved Japanese knife as a souvenir. Knives only in checked luggage!
-https://www.google.com/maps/search/?api=1&amp;query=Kappabashi%20kitchen%20street%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7884976,35.713061,0</coordinates></Point></Placemark>
-<Placemark><name>28 Jul · Hoppy Street</name><description>28 Jul. Cheap grilled food at outdoor tables
-https://www.google.com/maps/search/?api=1&amp;query=Hoppy%20Street%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7942208,35.713762,0</coordinates></Point></Placemark>
-<Placemark><name>29 Jul · Meiji Jingu</name><description>29 Jul. Free
-https://www.google.com/maps/search/?api=1&amp;query=Meiji%20Jingu%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.6996266,35.6748417,0</coordinates></Point></Placemark>
-<Placemark><name>29 Jul · Takeshita Street</name><description>29 Jul. Harajuku
-https://www.google.com/maps/search/?api=1&amp;query=Takeshita%20Street%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7049553,35.6711612,0</coordinates></Point></Placemark>
-<Placemark><name>29 Jul · Shibuya Crossing</name><description>29 Jul.
-https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Crossing%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7004982,35.6594951,0</coordinates></Point></Placemark>
-<Placemark><name>29 Jul · Shibuya Hikarie (11F Sky Lobby)</name><description>29 Jul. Free view
-https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Hikarie%20%2811F%20Sky%20Lobby%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7036853,35.6591803,0</coordinates></Point></Placemark>
-<Placemark><name>29 Jul · Shibuya Parco rooftop</name><description>29 Jul. Free rooftop
-https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Parco%20rooftop%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.6987487,35.6619271,0</coordinates></Point></Placemark>
-<Placemark><name>29 Jul · ★ Gotokuji (lucky-cat temple)</name><description>29 Jul. From TikTok: free, hundreds of maneki-neko. Optional morning before Harajuku
-https://www.google.com/maps/search/?api=1&amp;query=Gotokuji%20%28lucky-cat%20temple%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.6468507,35.6535429,0</coordinates></Point></Placemark>
-<Placemark><name>30 Jul · Tobu Asakusa Station</name><description>30 Jul. Train to Nikko
-https://www.google.com/maps/search/?api=1&amp;query=Tobu%20Asakusa%20Station%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7983401,35.7119772,0</coordinates></Point></Placemark>
-<Placemark><name>30 Jul · Nikko Toshogu</name><description>30 Jul. Day trip
-https://www.google.com/maps/search/?api=1&amp;query=Nikko%20Toshogu%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.6003825,36.7577934,0</coordinates></Point></Placemark>
-<Placemark><name>31 Jul · ★ Tsukiji Outer Market</name><description>31 Jul. From TikTok: free to walk, street-food breakfast (go ~08:00)
-https://www.google.com/maps/search/?api=1&amp;query=Tsukiji%20Outer%20Market%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7704732,35.6653884,0</coordinates></Point></Placemark>
-<Placemark><name>31 Jul · ★ Yakiniku Inoue Ginza</name><description>31 Jul. From TikTok: wagyu hitsumabushi lunch ¥2,400, 11:00–15:00. Reserve via their Instagram
-https://www.google.com/maps/search/?api=1&amp;query=Yakiniku%20Inoue%20Ginza%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7670566,35.6743786,0</coordinates></Point></Placemark>
-<Placemark><name>31 Jul · teamLab Planets</name><description>31 Jul. Book ahead
-https://www.google.com/maps/search/?api=1&amp;query=teamLab%20Planets%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.789728,35.64938,0</coordinates></Point></Placemark>
-<Placemark><name>31 Jul · Life-size Gundam (Odaiba)</name><description>31 Jul.
-https://www.google.com/maps/search/?api=1&amp;query=Life-size%20Gundam%20%28Odaiba%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.776006,35.624619,0</coordinates></Point></Placemark>
-<Placemark><name>31 Jul · Sumida Park (fireworks)</name><description>31 Jul. Sumida River Fireworks ~19:00 (to be confirmed)
-https://www.google.com/maps/search/?api=1&amp;query=Sumida%20Park%20%28fireworks%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.8031428,35.7155065,0</coordinates></Point></Placemark>
-<Placemark><name>1 Aug · Ueno Park</name><description>1 Aug. Free
-https://www.google.com/maps/search/?api=1&amp;query=Ueno%20Park%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7738278,35.7152915,0</coordinates></Point></Placemark>
-<Placemark><name>1 Aug · Ameyoko</name><description>1 Aug. Market street
-https://www.google.com/maps/search/?api=1&amp;query=Ameyoko%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7745414,35.7100241,0</coordinates></Point></Placemark>
-<Placemark><name>1 Aug · ★ Super Potato Akihabara</name><description>1 Aug. From TikTok: retro arcade, ¥100 a game
-https://www.google.com/maps/search/?api=1&amp;query=Super%20Potato%20Akihabara%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7707414,35.6993709,0</coordinates></Point></Placemark>
-<Placemark><name>1 Aug · Tokyo Metropolitan Government Building (45F)</name><description>1 Aug. Free view at sunset + projection mapping
-https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Metropolitan%20Government%20Building%20%2845F%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.6917094,35.6894957,0</coordinates></Point></Placemark>
-<Placemark><name>1 Aug · Omoide Yokocho</name><description>1 Aug. Shinjuku at night
-https://www.google.com/maps/search/?api=1&amp;query=Omoide%20Yokocho%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.6995016,35.6930689,0</coordinates></Point></Placemark>
-<Placemark><name>1 Aug · Godzilla head (Kabukicho)</name><description>1 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Godzilla%20head%20%28Kabukicho%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7022767,35.6955627,0</coordinates></Point></Placemark>
-<Placemark><name>1 Aug · Golden Gai</name><description>1 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Golden%20Gai%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7047001,35.6939905,0</coordinates></Point></Placemark>
-<Placemark><name>free view · KITTE rooftop garden</name><description>free view. Free view of Tokyo Station
-https://www.google.com/maps/search/?api=1&amp;query=KITTE%20rooftop%20garden%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.7647819,35.6798593,0</coordinates></Point></Placemark>
-<Placemark><name>free view · Bunkyo Civic Center (25F)</name><description>free view. Free view
-https://www.google.com/maps/search/?api=1&amp;query=Bunkyo%20Civic%20Center%20%2825F%29%20Tokyo</description><styleUrl>#Tokyo</styleUrl><Point><coordinates>139.752224,35.708012,0</coordinates></Point></Placemark>
+<Folder><name>⛩️ Temple &amp; shrine</name>
+<Placemark><name>⛩️ 28 Jul · Senso-ji</name><description>28 Jul. Free. Arrival morning; also lovely lit up at night
+https://www.google.com/maps/search/?api=1&amp;query=Senso-ji%20Tokyo</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>28 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7955265,35.7134032,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 29 Jul · Meiji Jingu</name><description>29 Jul. Free
+https://www.google.com/maps/search/?api=1&amp;query=Meiji%20Jingu%20Tokyo</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>29 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.6996266,35.6748417,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 29 Jul · ★ Gotokuji (lucky-cat temple)</name><description>29 Jul. From TikTok: free, hundreds of maneki-neko. Optional morning before Harajuku
+https://www.google.com/maps/search/?api=1&amp;query=Gotokuji%20%28lucky-cat%20temple%29%20Tokyo</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>29 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.6468507,35.6535429,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 30 Jul · Nikko Toshogu</name><description>30 Jul. Day trip
+https://www.google.com/maps/search/?api=1&amp;query=Nikko%20Toshogu%20Tokyo</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>30 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.6003825,36.7577934,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 4 Aug · ★ To-ji</name><description>4 Aug. From TikTok: five-storey pagoda, close to your stay. Grounds free; pagoda area paid
+https://www.google.com/maps/search/?api=1&amp;query=To-ji%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>4 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7477192,34.9806311,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 5 Aug · Tenryu-ji</name><description>5 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Tenryu-ji%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6729408,35.0162243,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 5 Aug · Otagi Nenbutsu-ji</name><description>5 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Otagi%20Nenbutsu-ji%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6612344,35.0311595,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 5 Aug · Yasaka Shrine</name><description>5 Aug. Lanterns at night
+https://www.google.com/maps/search/?api=1&amp;query=Yasaka%20Shrine%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7782611,35.0036027,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 5 Aug · Kiyomizu-dera</name><description>5 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Kiyomizu-dera%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7844389,34.994303,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 6 Aug · Fushimi Inari</name><description>6 Aug. 06:30
+https://www.google.com/maps/search/?api=1&amp;query=Fushimi%20Inari%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>6 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7797101,34.9675192,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 6 Aug · Kifune Shrine</name><description>6 Aug. Lanterns at dusk
+https://www.google.com/maps/search/?api=1&amp;query=Kifune%20Shrine%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>6 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7629362,35.1218892,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 7 Aug · Kinkaku-ji</name><description>7 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Kinkaku-ji%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>7 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7295373,35.0395293,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 8 Aug · Okunoin</name><description>8 Aug. At night
+https://www.google.com/maps/search/?api=1&amp;query=Okunoin%20Koyasan</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Koyasan</value></Data><Data name="Day"><value>8 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6053745,34.21878,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 9 Aug · Danjo Garan</name><description>9 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Danjo%20Garan%20Koyasan</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Koyasan</value></Data><Data name="Day"><value>9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5809,34.2128,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 9 Aug · Kongobu-ji</name><description>9 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Kongobu-ji%20Koyasan</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Koyasan</value></Data><Data name="Day"><value>9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5836872,34.2138822,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 9 Aug · ★ Sumiyoshi Taisha</name><description>9 Aug. From TikTok: free, arched red bridge. Optional stop on the way down from Koyasan (Sumiyoshi-higashi, Nankai)
+https://www.google.com/maps/search/?api=1&amp;query=Sumiyoshi%20Taisha%20Osaka</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.4931012,34.6130027,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 9 Aug · ★ Namba Yasaka Shrine</name><description>9 Aug. From TikTok: free, giant lion-head stage
+https://www.google.com/maps/search/?api=1&amp;query=Namba%20Yasaka%20Shrine%20Osaka</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.4967325,34.6614819,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ Osaka (half day) · ★ Katsuo-ji (daruma temple)</name><description>Osaka (half day). Maybe: daruma temple with the 6-stamp postcard. Half day from Osaka (Minoh-Kayano + bus); entry paid
+https://www.google.com/maps/search/?api=1&amp;query=Katsuo-ji%20%28daruma%20temple%29%20Japan</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>Osaka (half day)</value></Data><Data name="Status"><value>maybe</value></Data></ExtendedData><Point><coordinates>135.4923,34.8656,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 5 Aug · ★ Adashino Nenbutsu-ji</name><description>5 Aug. From your saved list: 8,000 stone statues, 5 min from Otagi Nenbutsu-ji (entry ~¥500)
+https://www.google.com/maps/search/?api=1&amp;query=Adashino%20Nenbutsu-ji%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6656131,35.0269596,0</coordinates></Point></Placemark>
+<Placemark><name>⛩️ 5 Aug · ★ Matsuo-taisha (optional)</name><description>5 Aug. From your saved list: shrine south of Arashiyama, optional end of the day
+https://www.google.com/maps/search/?api=1&amp;query=Matsuo-taisha%20%28optional%29%20Kyoto</description><styleUrl>#c1</styleUrl><ExtendedData><Data name="Category"><value>Temple &amp; shrine</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6849591,34.9999247,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>Kanazawa</name>
-<Placemark><name>2 Aug · Kenrokuen</name><description>2 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Kenrokuen%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.6623546,36.5624267,0</coordinates></Point></Placemark>
-<Placemark><name>2 Aug · 21st Century Museum</name><description>2 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=21st%20Century%20Museum%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.6582097,36.5608382,0</coordinates></Point></Placemark>
-<Placemark><name>2 Aug · Higashi Chaya district</name><description>2 Aug. At dusk
-https://www.google.com/maps/search/?api=1&amp;query=Higashi%20Chaya%20district%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.6666756,36.5725559,0</coordinates></Point></Placemark>
-<Placemark><name>2 Aug · Kazuemachi</name><description>2 Aug. Riverside teahouse street
-https://www.google.com/maps/search/?api=1&amp;query=Kazuemachi%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.6637447,36.5722833,0</coordinates></Point></Placemark>
-<Placemark><name>2–3 Aug · Omicho Market</name><description>2–3 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Omicho%20Market%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.6557781,36.5718658,0</coordinates></Point></Placemark>
-<Placemark><name>3 Aug · Kanazawa Station Tsuzumi gate</name><description>3 Aug. Lit up at night
-https://www.google.com/maps/search/?api=1&amp;query=Kanazawa%20Station%20Tsuzumi%20gate%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.649115,36.5777825,0</coordinates></Point></Placemark>
-<Placemark><name>free view · Ishikawa Prefectural Office (19F)</name><description>free view. Free view at sunset
-https://www.google.com/maps/search/?api=1&amp;query=Ishikawa%20Prefectural%20Office%20%2819F%29%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.625725,36.594652,0</coordinates></Point></Placemark>
-<Placemark><name>3 Aug · Shirakawa-go</name><description>3 Aug. Day trip, bus needs a reservation
-https://www.google.com/maps/search/?api=1&amp;query=Shirakawa-go%20Kanazawa</description><styleUrl>#Kanazawa</styleUrl><Point><coordinates>136.9057401,36.2541194,0</coordinates></Point></Placemark>
+<Folder><name>🍜 Food &amp; markets</name>
+<Placemark><name>🍜 28 Jul · Hoppy Street</name><description>28 Jul. Cheap grilled food at outdoor tables
+https://www.google.com/maps/search/?api=1&amp;query=Hoppy%20Street%20Tokyo</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>28 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7942208,35.713762,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 31 Jul · ★ Tsukiji Outer Market</name><description>31 Jul. From TikTok: free to walk, street-food breakfast (go ~08:00)
+https://www.google.com/maps/search/?api=1&amp;query=Tsukiji%20Outer%20Market%20Tokyo</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>31 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7704732,35.6653884,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 31 Jul · ★ Yakiniku Inoue Ginza</name><description>31 Jul. From TikTok: wagyu hitsumabushi lunch ¥2,400, 11:00–15:00. Reserve via their Instagram
+https://www.google.com/maps/search/?api=1&amp;query=Yakiniku%20Inoue%20Ginza%20Tokyo</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>31 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7670566,35.6743786,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 1 Aug · Ameyoko</name><description>1 Aug. Market street
+https://www.google.com/maps/search/?api=1&amp;query=Ameyoko%20Tokyo</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>1 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7745414,35.7100241,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 1 Aug · Omoide Yokocho</name><description>1 Aug. Shinjuku at night
+https://www.google.com/maps/search/?api=1&amp;query=Omoide%20Yokocho%20Tokyo</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>1 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.6995016,35.6930689,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 2–3 Aug · Omicho Market</name><description>2–3 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Omicho%20Market%20Kanazawa</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>2–3 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.6557781,36.5718658,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 5 Aug · ★ %Arabica Arashiyama</name><description>5 Aug. From TikTok: coffee on the river
+https://www.google.com/maps/search/?api=1&amp;query=%25Arabica%20Arashiyama%20Kyoto</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6764357,35.0135408,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 7 Aug · Nishiki Market</name><description>7 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Nishiki%20Market%20Kyoto</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>7 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7655699,35.0050244,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 7 Aug · ★ Ippodo Tea main store</name><description>7 Aug. From TikTok: matcha at the 300-year-old tea shop, near Nishiki
+https://www.google.com/maps/search/?api=1&amp;query=Ippodo%20Tea%20main%20store%20Kyoto</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>7 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7673552,35.0144633,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 9 Aug · ★ Manpukuya Namba</name><description>9 Aug. From TikTok: all-you-can-eat izakaya + DIY takoyaki from ¥2,500 (online booking only for that price) (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=Manpukuya%20Namba%20Osaka</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5015,34.6655,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 10 Aug · ★ Yakiniku Club Umeda</name><description>10 Aug. From TikTok: all-you-can-eat wagyu, 147 items ¥4,980. Weekdays from 16:00; reserve via Tabelog (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=Yakiniku%20Club%20Umeda%20Osaka</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>10 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.4985,34.703,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 11 Aug · ★ My Neighbor (sandwiches)</name><description>11 Aug. From TikTok: breakfast sandwiches, 09:00–15:00 (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=My%20Neighbor%20%28sandwiches%29%20Osaka</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>11 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.493,34.6825,0</coordinates></Point></Placemark>
+<Placemark><name>🍜 11 Aug · Kuromon Market</name><description>11 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Kuromon%20Market%20Osaka</description><styleUrl>#c2</styleUrl><ExtendedData><Data name="Category"><value>Food &amp; markets</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>11 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5069795,34.6653277,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>Kyoto</name>
-<Placemark><name>4 Aug · Kyoto Railway Museum</name><description>4 Aug. 10 min walk from your stay
-https://www.google.com/maps/search/?api=1&amp;query=Kyoto%20Railway%20Museum%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7426965,34.9864888,0</coordinates></Point></Placemark>
-<Placemark><name>4 Aug · ★ To-ji</name><description>4 Aug. From TikTok: five-storey pagoda, close to your stay. Grounds free; pagoda area paid
-https://www.google.com/maps/search/?api=1&amp;query=To-ji%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7477192,34.9806311,0</coordinates></Point></Placemark>
-<Placemark><name>4 Aug · Kyoto Station Skyway</name><description>4 Aug. Free view (15F)
-https://www.google.com/maps/search/?api=1&amp;query=Kyoto%20Station%20Skyway%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7588365,34.9864515,0</coordinates></Point></Placemark>
-<Placemark><name>4 Aug · Pontocho</name><description>4 Aug. At night
-https://www.google.com/maps/search/?api=1&amp;query=Pontocho%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7712126,35.0042456,0</coordinates></Point></Placemark>
-<Placemark><name>4 Aug · Gion Shirakawa</name><description>4 Aug. At night
-https://www.google.com/maps/search/?api=1&amp;query=Gion%20Shirakawa%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7729403,35.005358,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · ★ %Arabica Arashiyama</name><description>5 Aug. From TikTok: coffee on the river
-https://www.google.com/maps/search/?api=1&amp;query=%25Arabica%20Arashiyama%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6764357,35.0135408,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · Arashiyama bamboo grove</name><description>5 Aug. Early!
-https://www.google.com/maps/search/?api=1&amp;query=Arashiyama%20bamboo%20grove%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6711482,35.0167419,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · Tenryu-ji</name><description>5 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Tenryu-ji%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6729408,35.0162243,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · Otagi Nenbutsu-ji</name><description>5 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Otagi%20Nenbutsu-ji%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6612344,35.0311595,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · ★ Kimono Forest</name><description>5 Aug. From TikTok: free, lit poles at the Randen station
-https://www.google.com/maps/search/?api=1&amp;query=Kimono%20Forest%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6779,35.0153,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · Yasaka Shrine</name><description>5 Aug. Lanterns at night
-https://www.google.com/maps/search/?api=1&amp;query=Yasaka%20Shrine%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7782611,35.0036027,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · Sannenzaka</name><description>5 Aug. After ~18:00
-https://www.google.com/maps/search/?api=1&amp;query=Sannenzaka%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7810235,34.9968021,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · Kiyomizu-dera</name><description>5 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Kiyomizu-dera%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7844389,34.994303,0</coordinates></Point></Placemark>
-<Placemark><name>6 Aug · Fushimi Inari</name><description>6 Aug. 06:30
-https://www.google.com/maps/search/?api=1&amp;query=Fushimi%20Inari%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7797101,34.9675192,0</coordinates></Point></Placemark>
-<Placemark><name>6 Aug · Kifune Shrine</name><description>6 Aug. Lanterns at dusk
-https://www.google.com/maps/search/?api=1&amp;query=Kifune%20Shrine%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7629362,35.1218892,0</coordinates></Point></Placemark>
-<Placemark><name>7 Aug · Kinkaku-ji</name><description>7 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Kinkaku-ji%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7295373,35.0395293,0</coordinates></Point></Placemark>
-<Placemark><name>7 Aug · Nishiki Market</name><description>7 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Nishiki%20Market%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7655699,35.0050244,0</coordinates></Point></Placemark>
-<Placemark><name>7 Aug · ★ Ippodo Tea main store</name><description>7 Aug. From TikTok: matcha at the 300-year-old tea shop, near Nishiki
-https://www.google.com/maps/search/?api=1&amp;query=Ippodo%20Tea%20main%20store%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.7673552,35.0144633,0</coordinates></Point></Placemark>
-<Placemark><name>7 Aug · Nara Park (option)</name><description>7 Aug. Half day option
-https://www.google.com/maps/search/?api=1&amp;query=Nara%20Park%20%28option%29%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.8545975,34.6829008,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · ★ Adashino Nenbutsu-ji</name><description>5 Aug. From your saved list: 8,000 stone statues, 5 min from Otagi Nenbutsu-ji (entry ~¥500)
-https://www.google.com/maps/search/?api=1&amp;query=Adashino%20Nenbutsu-ji%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6656131,35.0269596,0</coordinates></Point></Placemark>
-<Placemark><name>5 Aug · ★ Matsuo-taisha (optional)</name><description>5 Aug. From your saved list: shrine south of Arashiyama, optional end of the day
-https://www.google.com/maps/search/?api=1&amp;query=Matsuo-taisha%20%28optional%29%20Kyoto</description><styleUrl>#Kyoto</styleUrl><Point><coordinates>135.6849591,34.9999247,0</coordinates></Point></Placemark>
+<Folder><name>📸 Free viewpoint</name>
+<Placemark><name>📸 28 Jul · Asakusa Culture Tourist Info Center (8F)</name><description>28 Jul. Free view over Senso-ji and Skytree
+https://www.google.com/maps/search/?api=1&amp;query=Asakusa%20Culture%20Tourist%20Info%20Center%20%288F%29%20Tokyo</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>28 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7965189,35.7106419,0</coordinates></Point></Placemark>
+<Placemark><name>📸 29 Jul · Shibuya Hikarie (11F Sky Lobby)</name><description>29 Jul. Free view
+https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Hikarie%20%2811F%20Sky%20Lobby%29%20Tokyo</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>29 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7036853,35.6591803,0</coordinates></Point></Placemark>
+<Placemark><name>📸 29 Jul · Shibuya Parco rooftop</name><description>29 Jul. Free rooftop
+https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Parco%20rooftop%20Tokyo</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>29 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.6987487,35.6619271,0</coordinates></Point></Placemark>
+<Placemark><name>📸 1 Aug · Tokyo Metropolitan Government Building (45F)</name><description>1 Aug. Free view at sunset + projection mapping
+https://www.google.com/maps/search/?api=1&amp;query=Tokyo%20Metropolitan%20Government%20Building%20%2845F%29%20Tokyo</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>1 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.6917094,35.6894957,0</coordinates></Point></Placemark>
+<Placemark><name>📸 free view · KITTE rooftop garden</name><description>free view. Free view of Tokyo Station
+https://www.google.com/maps/search/?api=1&amp;query=KITTE%20rooftop%20garden%20Tokyo</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>free view</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7647819,35.6798593,0</coordinates></Point></Placemark>
+<Placemark><name>📸 free view · Bunkyo Civic Center (25F)</name><description>free view. Free view
+https://www.google.com/maps/search/?api=1&amp;query=Bunkyo%20Civic%20Center%20%2825F%29%20Tokyo</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>free view</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.752224,35.708012,0</coordinates></Point></Placemark>
+<Placemark><name>📸 free view · Ishikawa Prefectural Office (19F)</name><description>free view. Free view at sunset
+https://www.google.com/maps/search/?api=1&amp;query=Ishikawa%20Prefectural%20Office%20%2819F%29%20Kanazawa</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>free view</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.625725,36.594652,0</coordinates></Point></Placemark>
+<Placemark><name>📸 4 Aug · Kyoto Station Skyway</name><description>4 Aug. Free view (15F)
+https://www.google.com/maps/search/?api=1&amp;query=Kyoto%20Station%20Skyway%20Kyoto</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>4 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7588365,34.9864515,0</coordinates></Point></Placemark>
+<Placemark><name>📸 10 Aug · Osaka Station City rooftop (Tenku no Noen)</name><description>10 Aug. Free view
+https://www.google.com/maps/search/?api=1&amp;query=Osaka%20Station%20City%20rooftop%20%28Tenku%20no%20Noen%29%20Osaka</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>10 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.494291,34.7016242,0</coordinates></Point></Placemark>
+<Placemark><name>📸 free view · Abeno Harukas (16F)</name><description>free view. Free terrace
+https://www.google.com/maps/search/?api=1&amp;query=Abeno%20Harukas%20%2816F%29%20Osaka</description><styleUrl>#c3</styleUrl><ExtendedData><Data name="Category"><value>Free viewpoint</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>free view</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5140068,34.6457685,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>Koyasan</name>
-<Placemark><name>8 Aug · Nankai Namba Station</name><description>8 Aug. Buy the Koyasan World Heritage Ticket here
-https://www.google.com/maps/search/?api=1&amp;query=Nankai%20Namba%20Station%20Koyasan</description><styleUrl>#Koyasan</styleUrl><Point><coordinates>135.5016,34.6627,0</coordinates></Point></Placemark>
-<Placemark><name>8 Aug · Okunoin</name><description>8 Aug. At night
-https://www.google.com/maps/search/?api=1&amp;query=Okunoin%20Koyasan</description><styleUrl>#Koyasan</styleUrl><Point><coordinates>135.6053745,34.21878,0</coordinates></Point></Placemark>
-<Placemark><name>9 Aug · Danjo Garan</name><description>9 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Danjo%20Garan%20Koyasan</description><styleUrl>#Koyasan</styleUrl><Point><coordinates>135.5809,34.2128,0</coordinates></Point></Placemark>
-<Placemark><name>9 Aug · Kongobu-ji</name><description>9 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Kongobu-ji%20Koyasan</description><styleUrl>#Koyasan</styleUrl><Point><coordinates>135.5836872,34.2138822,0</coordinates></Point></Placemark>
+<Folder><name>🌳 Nature &amp; gardens</name>
+<Placemark><name>🌳 31 Jul · Sumida Park (fireworks)</name><description>31 Jul. Sumida River Fireworks ~19:00 (to be confirmed)
+https://www.google.com/maps/search/?api=1&amp;query=Sumida%20Park%20%28fireworks%29%20Tokyo</description><styleUrl>#c4</styleUrl><ExtendedData><Data name="Category"><value>Nature &amp; gardens</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>31 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.8031428,35.7155065,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 1 Aug · Ueno Park</name><description>1 Aug. Free
+https://www.google.com/maps/search/?api=1&amp;query=Ueno%20Park%20Tokyo</description><styleUrl>#c4</styleUrl><ExtendedData><Data name="Category"><value>Nature &amp; gardens</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>1 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7738278,35.7152915,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 2 Aug · Kenrokuen</name><description>2 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Kenrokuen%20Kanazawa</description><styleUrl>#c4</styleUrl><ExtendedData><Data name="Category"><value>Nature &amp; gardens</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>2 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.6623546,36.5624267,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 5 Aug · Arashiyama bamboo grove</name><description>5 Aug. Early!
+https://www.google.com/maps/search/?api=1&amp;query=Arashiyama%20bamboo%20grove%20Kyoto</description><styleUrl>#c4</styleUrl><ExtendedData><Data name="Category"><value>Nature &amp; gardens</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6711482,35.0167419,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 7 Aug · Nara Park (option)</name><description>7 Aug. Half day option
+https://www.google.com/maps/search/?api=1&amp;query=Nara%20Park%20%28option%29%20Kyoto</description><styleUrl>#c4</styleUrl><ExtendedData><Data name="Category"><value>Nature &amp; gardens</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>7 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.8545975,34.6829008,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 saved list · ★ Kyoto City Rakusai Bamboo Park</name><description>saved list. From your saved list; skipped, Arashiyama bamboo is on 5 Aug
+https://www.google.com/maps/search/?api=1&amp;query=Kyoto%20City%20Rakusai%20Bamboo%20Park%20Japan</description><styleUrl>#c4</styleUrl><ExtendedData><Data name="Category"><value>Nature &amp; gardens</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>saved list</value></Data><Data name="Status"><value>not planned</value></Data></ExtendedData><Point><coordinates>135.6871176,34.9592451,0</coordinates></Point></Placemark>
+<Placemark><name>🌳 saved list · ★ Izu Panorama Park</name><description>saved list. From your saved list; not on your route (Izu peninsula)
+https://www.google.com/maps/search/?api=1&amp;query=Izu%20Panorama%20Park%20Japan</description><styleUrl>#c4</styleUrl><ExtendedData><Data name="Category"><value>Nature &amp; gardens</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>saved list</value></Data><Data name="Status"><value>not planned</value></Data></ExtendedData><Point><coordinates>138.92843209999998,35.026650599999996,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>Osaka</name>
-<Placemark><name>9 Aug · ★ Sumiyoshi Taisha</name><description>9 Aug. From TikTok: free, arched red bridge. Optional stop on the way down from Koyasan (Sumiyoshi-higashi, Nankai)
-https://www.google.com/maps/search/?api=1&amp;query=Sumiyoshi%20Taisha%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.4931012,34.6130027,0</coordinates></Point></Placemark>
-<Placemark><name>9 Aug · ★ Namba Yasaka Shrine</name><description>9 Aug. From TikTok: free, giant lion-head stage
-https://www.google.com/maps/search/?api=1&amp;query=Namba%20Yasaka%20Shrine%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.4967325,34.6614819,0</coordinates></Point></Placemark>
-<Placemark><name>9 Aug · Dotonbori / Glico sign</name><description>9 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Dotonbori%20/%20Glico%20sign%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5012988,34.668813,0</coordinates></Point></Placemark>
-<Placemark><name>9 Aug · Hozenji Yokocho</name><description>9 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Hozenji%20Yokocho%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5033179,34.6679653,0</coordinates></Point></Placemark>
-<Placemark><name>9 Aug · ★ Manpukuya Namba</name><description>9 Aug. From TikTok: all-you-can-eat izakaya + DIY takoyaki from ¥2,500 (online booking only for that price) (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=Manpukuya%20Namba%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5015,34.6655,0</coordinates></Point></Placemark>
-<Placemark><name>10 Aug · Himeji Castle</name><description>10 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Himeji%20Castle%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>134.69402,34.8393313,0</coordinates></Point></Placemark>
-<Placemark><name>10 Aug · Osaka Station City rooftop (Tenku no Noen)</name><description>10 Aug. Free view
-https://www.google.com/maps/search/?api=1&amp;query=Osaka%20Station%20City%20rooftop%20%28Tenku%20no%20Noen%29%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.494291,34.7016242,0</coordinates></Point></Placemark>
-<Placemark><name>10 Aug · ★ Yakiniku Club Umeda</name><description>10 Aug. From TikTok: all-you-can-eat wagyu, 147 items ¥4,980. Weekdays from 16:00; reserve via Tabelog (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=Yakiniku%20Club%20Umeda%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.4985,34.703,0</coordinates></Point></Placemark>
-<Placemark><name>10 Aug · Shinsekai</name><description>10 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Shinsekai%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5061908,34.6520901,0</coordinates></Point></Placemark>
-<Placemark><name>10 Aug · ★ Round1 Sennichimae (Spo-Cha)</name><description>10 Aug. From TikTok: unlimited bowling, arcade, karaoke, sports. Night pack after 20:00 (optional) (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=Round1%20Sennichimae%20%28Spo-Cha%29%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5045,34.6653,0</coordinates></Point></Placemark>
-<Placemark><name>free view · Abeno Harukas (16F)</name><description>free view. Free terrace
-https://www.google.com/maps/search/?api=1&amp;query=Abeno%20Harukas%20%2816F%29%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5140068,34.6457685,0</coordinates></Point></Placemark>
-<Placemark><name>11 Aug · ★ My Neighbor (sandwiches)</name><description>11 Aug. From TikTok: breakfast sandwiches, 09:00–15:00 (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=My%20Neighbor%20%28sandwiches%29%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.493,34.6825,0</coordinates></Point></Placemark>
-<Placemark><name>11 Aug · Osaka Castle</name><description>11 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Osaka%20Castle%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5253958,34.6871828,0</coordinates></Point></Placemark>
-<Placemark><name>11 Aug · Kuromon Market</name><description>11 Aug.
-https://www.google.com/maps/search/?api=1&amp;query=Kuromon%20Market%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.5069795,34.6653277,0</coordinates></Point></Placemark>
-<Placemark><name>11 Aug · Shin-Osaka Station</name><description>11 Aug. Shinkansen ~17:00
-https://www.google.com/maps/search/?api=1&amp;query=Shin-Osaka%20Station%20Osaka</description><styleUrl>#Osaka</styleUrl><Point><coordinates>135.4985436,34.7328955,0</coordinates></Point></Placemark>
+<Folder><name>🏯 Castle &amp; museum</name>
+<Placemark><name>🏯 2 Aug · 21st Century Museum</name><description>2 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=21st%20Century%20Museum%20Kanazawa</description><styleUrl>#c5</styleUrl><ExtendedData><Data name="Category"><value>Castle &amp; museum</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>2 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.6582097,36.5608382,0</coordinates></Point></Placemark>
+<Placemark><name>🏯 4 Aug · Kyoto Railway Museum</name><description>4 Aug. 10 min walk from your stay
+https://www.google.com/maps/search/?api=1&amp;query=Kyoto%20Railway%20Museum%20Kyoto</description><styleUrl>#c5</styleUrl><ExtendedData><Data name="Category"><value>Castle &amp; museum</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>4 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7426965,34.9864888,0</coordinates></Point></Placemark>
+<Placemark><name>🏯 10 Aug · Himeji Castle</name><description>10 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Himeji%20Castle%20Osaka</description><styleUrl>#c5</styleUrl><ExtendedData><Data name="Category"><value>Castle &amp; museum</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>10 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>134.69402,34.8393313,0</coordinates></Point></Placemark>
+<Placemark><name>🏯 11 Aug · Osaka Castle</name><description>11 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Osaka%20Castle%20Osaka</description><styleUrl>#c5</styleUrl><ExtendedData><Data name="Category"><value>Castle &amp; museum</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>11 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5253958,34.6871828,0</coordinates></Point></Placemark>
+<Placemark><name>🏯 saved list · ★ Kiyosu Castle</name><description>saved list. From your saved list; not on your route (near Nagoya)
+https://www.google.com/maps/search/?api=1&amp;query=Kiyosu%20Castle%20Japan</description><styleUrl>#c5</styleUrl><ExtendedData><Data name="Category"><value>Castle &amp; museum</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>saved list</value></Data><Data name="Status"><value>not planned</value></Data></ExtendedData><Point><coordinates>136.8435922,35.2165651,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>Maybe</name>
-<Placemark><name>Kyoto (any day) · ★ ZEN Chopsticks workshop</name><description>Kyoto (any day). Maybe: make your own chopsticks, ~£38 p.p. per the video (check the current price) (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=ZEN%20Chopsticks%20workshop%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.775,35.0037,0</coordinates></Point></Placemark>
-<Placemark><name>Kyoto (any day) · ★ Maikoya Nishiki (kimono tea ceremony)</name><description>Kyoto (any day). Maybe: tea ceremony in a kimono, paid (check price and book ahead) (pin is approximate; use the search link)
-https://www.google.com/maps/search/?api=1&amp;query=Maikoya%20Nishiki%20%28kimono%20tea%20ceremony%29%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.764,35.005,0</coordinates></Point></Placemark>
-<Placemark><name>Osaka (half day) · ★ Katsuo-ji (daruma temple)</name><description>Osaka (half day). Maybe: daruma temple with the 6-stamp postcard. Half day from Osaka (Minoh-Kayano + bus); entry paid
-https://www.google.com/maps/search/?api=1&amp;query=Katsuo-ji%20%28daruma%20temple%29%20Japan</description><styleUrl>#Maybe</styleUrl><Point><coordinates>135.4923,34.8656,0</coordinates></Point></Placemark>
+<Folder><name>🏮 Streets &amp; nightlife</name>
+<Placemark><name>🏮 28 Jul · ★ Kappabashi kitchen street</name><description>28 Jul. From TikTok: engraved Japanese knife as a souvenir. Knives only in checked luggage!
+https://www.google.com/maps/search/?api=1&amp;query=Kappabashi%20kitchen%20street%20Tokyo</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>28 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7884976,35.713061,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 29 Jul · Takeshita Street</name><description>29 Jul. Harajuku
+https://www.google.com/maps/search/?api=1&amp;query=Takeshita%20Street%20Tokyo</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>29 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7049553,35.6711612,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 29 Jul · Shibuya Crossing</name><description>29 Jul.
+https://www.google.com/maps/search/?api=1&amp;query=Shibuya%20Crossing%20Tokyo</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>29 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7004982,35.6594951,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 1 Aug · Godzilla head (Kabukicho)</name><description>1 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Godzilla%20head%20%28Kabukicho%29%20Tokyo</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>1 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7022767,35.6955627,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 1 Aug · Golden Gai</name><description>1 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Golden%20Gai%20Tokyo</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>1 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7047001,35.6939905,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 2 Aug · Higashi Chaya district</name><description>2 Aug. At dusk
+https://www.google.com/maps/search/?api=1&amp;query=Higashi%20Chaya%20district%20Kanazawa</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>2 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.6666756,36.5725559,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 2 Aug · Kazuemachi</name><description>2 Aug. Riverside teahouse street
+https://www.google.com/maps/search/?api=1&amp;query=Kazuemachi%20Kanazawa</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>2 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.6637447,36.5722833,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 3 Aug · Shirakawa-go</name><description>3 Aug. Day trip, bus needs a reservation
+https://www.google.com/maps/search/?api=1&amp;query=Shirakawa-go%20Kanazawa</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>3 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.9057401,36.2541194,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 4 Aug · Pontocho</name><description>4 Aug. At night
+https://www.google.com/maps/search/?api=1&amp;query=Pontocho%20Kyoto</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>4 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7712126,35.0042456,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 4 Aug · Gion Shirakawa</name><description>4 Aug. At night
+https://www.google.com/maps/search/?api=1&amp;query=Gion%20Shirakawa%20Kyoto</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>4 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7729403,35.005358,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 5 Aug · ★ Kimono Forest</name><description>5 Aug. From TikTok: free, lit poles at the Randen station
+https://www.google.com/maps/search/?api=1&amp;query=Kimono%20Forest%20Kyoto</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.6779,35.0153,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 5 Aug · Sannenzaka</name><description>5 Aug. After ~18:00
+https://www.google.com/maps/search/?api=1&amp;query=Sannenzaka%20Kyoto</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Kyoto</value></Data><Data name="Day"><value>5 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.7810235,34.9968021,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 9 Aug · Dotonbori / Glico sign</name><description>9 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Dotonbori%20/%20Glico%20sign%20Osaka</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5012988,34.668813,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 9 Aug · Hozenji Yokocho</name><description>9 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Hozenji%20Yokocho%20Osaka</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>9 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5033179,34.6679653,0</coordinates></Point></Placemark>
+<Placemark><name>🏮 10 Aug · Shinsekai</name><description>10 Aug.
+https://www.google.com/maps/search/?api=1&amp;query=Shinsekai%20Osaka</description><styleUrl>#c6</styleUrl><ExtendedData><Data name="Category"><value>Streets &amp; nightlife</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>10 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5061908,34.6520901,0</coordinates></Point></Placemark>
 </Folder>
-<Folder><name>Not planned</name>
-<Placemark><name>saved list · ★ Kiyosu Castle</name><description>saved list. From your saved list; not on your route (near Nagoya)
-https://www.google.com/maps/search/?api=1&amp;query=Kiyosu%20Castle%20Japan</description><styleUrl>#Not planned</styleUrl><Point><coordinates>136.8435922,35.2165651,0</coordinates></Point></Placemark>
-<Placemark><name>saved list · ★ Kyoto City Rakusai Bamboo Park</name><description>saved list. From your saved list; skipped, Arashiyama bamboo is on 5 Aug
-https://www.google.com/maps/search/?api=1&amp;query=Kyoto%20City%20Rakusai%20Bamboo%20Park%20Japan</description><styleUrl>#Not planned</styleUrl><Point><coordinates>135.6871176,34.9592451,0</coordinates></Point></Placemark>
-<Placemark><name>saved list · ★ Izu Panorama Park</name><description>saved list. From your saved list; not on your route (Izu peninsula)
-https://www.google.com/maps/search/?api=1&amp;query=Izu%20Panorama%20Park%20Japan</description><styleUrl>#Not planned</styleUrl><Point><coordinates>138.92843209999998,35.026650599999996,0</coordinates></Point></Placemark>
+<Folder><name>🎮 Fun &amp; activities</name>
+<Placemark><name>🎮 31 Jul · teamLab Planets</name><description>31 Jul. Book ahead
+https://www.google.com/maps/search/?api=1&amp;query=teamLab%20Planets%20Tokyo</description><styleUrl>#c7</styleUrl><ExtendedData><Data name="Category"><value>Fun &amp; activities</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>31 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.789728,35.64938,0</coordinates></Point></Placemark>
+<Placemark><name>🎮 31 Jul · Life-size Gundam (Odaiba)</name><description>31 Jul.
+https://www.google.com/maps/search/?api=1&amp;query=Life-size%20Gundam%20%28Odaiba%29%20Tokyo</description><styleUrl>#c7</styleUrl><ExtendedData><Data name="Category"><value>Fun &amp; activities</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>31 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.776006,35.624619,0</coordinates></Point></Placemark>
+<Placemark><name>🎮 1 Aug · ★ Super Potato Akihabara</name><description>1 Aug. From TikTok: retro arcade, ¥100 a game
+https://www.google.com/maps/search/?api=1&amp;query=Super%20Potato%20Akihabara%20Tokyo</description><styleUrl>#c7</styleUrl><ExtendedData><Data name="Category"><value>Fun &amp; activities</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>1 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7707414,35.6993709,0</coordinates></Point></Placemark>
+<Placemark><name>🎮 10 Aug · ★ Round1 Sennichimae (Spo-Cha)</name><description>10 Aug. From TikTok: unlimited bowling, arcade, karaoke, sports. Night pack after 20:00 (optional) (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=Round1%20Sennichimae%20%28Spo-Cha%29%20Osaka</description><styleUrl>#c7</styleUrl><ExtendedData><Data name="Category"><value>Fun &amp; activities</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>10 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5045,34.6653,0</coordinates></Point></Placemark>
+<Placemark><name>🎮 Kyoto (any day) · ★ ZEN Chopsticks workshop</name><description>Kyoto (any day). Maybe: make your own chopsticks, ~£38 p.p. per the video (check the current price) (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=ZEN%20Chopsticks%20workshop%20Japan</description><styleUrl>#c7</styleUrl><ExtendedData><Data name="Category"><value>Fun &amp; activities</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>Kyoto (any day)</value></Data><Data name="Status"><value>maybe</value></Data></ExtendedData><Point><coordinates>135.775,35.0037,0</coordinates></Point></Placemark>
+<Placemark><name>🎮 Kyoto (any day) · ★ Maikoya Nishiki (kimono tea ceremony)</name><description>Kyoto (any day). Maybe: tea ceremony in a kimono, paid (check price and book ahead) (pin is approximate; use the search link)
+https://www.google.com/maps/search/?api=1&amp;query=Maikoya%20Nishiki%20%28kimono%20tea%20ceremony%29%20Japan</description><styleUrl>#c7</styleUrl><ExtendedData><Data name="Category"><value>Fun &amp; activities</value></Data><Data name="City"><value></value></Data><Data name="Day"><value>Kyoto (any day)</value></Data><Data name="Status"><value>maybe</value></Data></ExtendedData><Point><coordinates>135.764,35.005,0</coordinates></Point></Placemark>
+</Folder>
+<Folder><name>🚆 Stations</name>
+<Placemark><name>🚆 30 Jul · Tobu Asakusa Station</name><description>30 Jul. Train to Nikko
+https://www.google.com/maps/search/?api=1&amp;query=Tobu%20Asakusa%20Station%20Tokyo</description><styleUrl>#c8</styleUrl><ExtendedData><Data name="Category"><value>Stations</value></Data><Data name="City"><value>Tokyo</value></Data><Data name="Day"><value>30 Jul</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>139.7983401,35.7119772,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 3 Aug · Kanazawa Station Tsuzumi gate</name><description>3 Aug. Lit up at night
+https://www.google.com/maps/search/?api=1&amp;query=Kanazawa%20Station%20Tsuzumi%20gate%20Kanazawa</description><styleUrl>#c8</styleUrl><ExtendedData><Data name="Category"><value>Stations</value></Data><Data name="City"><value>Kanazawa</value></Data><Data name="Day"><value>3 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>136.649115,36.5777825,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 8 Aug · Nankai Namba Station</name><description>8 Aug. Buy the Koyasan World Heritage Ticket here
+https://www.google.com/maps/search/?api=1&amp;query=Nankai%20Namba%20Station%20Koyasan</description><styleUrl>#c8</styleUrl><ExtendedData><Data name="Category"><value>Stations</value></Data><Data name="City"><value>Koyasan</value></Data><Data name="Day"><value>8 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.5016,34.6627,0</coordinates></Point></Placemark>
+<Placemark><name>🚆 11 Aug · Shin-Osaka Station</name><description>11 Aug. Shinkansen ~17:00
+https://www.google.com/maps/search/?api=1&amp;query=Shin-Osaka%20Station%20Osaka</description><styleUrl>#c8</styleUrl><ExtendedData><Data name="Category"><value>Stations</value></Data><Data name="City"><value>Osaka</value></Data><Data name="Day"><value>11 Aug</value></Data><Data name="Status"><value>planned</value></Data></ExtendedData><Point><coordinates>135.4985436,34.7328955,0</coordinates></Point></Placemark>
 </Folder>
 </Document></kml>
