@@ -21,7 +21,7 @@ for k,(em,ic,co,_) in C.items():
         la,lo=g[q][:2]; n_+=1
         gm="https://www.google.com/maps/search/?api=1&query="+urllib.parse.quote(n+' '+city.get(L,'Japan'))
         status='maybe' if L=='Maybe' else 'not planned' if L=='Not planned' else 'planned'
-        desc=f"{d}. {note}".strip()+(" (pin is approximate; use the search link)" if q in approx else "")+f"\n{gm}"
+        desc=f"{d}. {note}".strip()+(" (pin is approximate; use the search link)" if (q in approx or (len(g[q])>2 and g[q][2]=="approx")) else "")+f"\n{gm}"
         out.append(f'<Placemark><name>{x(em+" "+d+" · "+("★ " if new else "")+n)}</name><description>{x(desc)}</description><styleUrl>#{sid[k]}</styleUrl>'
           f'<ExtendedData><Data name="Category"><value>{x(k)}</value></Data><Data name="City"><value>{x(L if L in city else "")}</value></Data><Data name="Day"><value>{x(d)}</value></Data><Data name="Status"><value>{status}</value></Data></ExtendedData>'
           f'<Point><coordinates>{lo},{la},0</coordinates></Point></Placemark>')
