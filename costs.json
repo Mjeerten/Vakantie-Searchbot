@@ -2,7 +2,7 @@
   "_note": "Rough per-person estimates in EUR for summer 2027, used when the bot cannot look a price up. Edit freely; the hub settings can override perDay values. Train prices are standard reserved seats (Japan: Shinkansen Nozomi/Hikari, bought as single tickets, usually cheaper than a 7-day JR Pass for Tokyo-Kyoto-Osaka routes).",
   "countries": {
     "Japan": {
-      "foodPerDay": 20,
+      "foodPerDay": 29,
       "activitiesPerDay": 10,
       "localTransportPerDay": 8,
       "airportTransfer": 12,
