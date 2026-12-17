@@ -1,28 +1,27 @@
 # Opdracht: Google Maps-lijsten voor de Japan-reis
 
 Plak deze hele tekst in een Claude Code-sessie die **lokaal op mijn computer** draait.
-Het gaat om 127 plekken in 7 lijsten. Reken op ongeveer 1,5–2 uur.
+Het gaat om 100 plekken in 6 lijsten. Reken op ongeveer 1–1,5 uur. (De eetplekken staan in een aparte opdracht: food-list-prompt.md.)
 
 ## Wat je moet doen
-Sla de plekken hieronder op in mijn Google Maps-account, verdeeld over 7 opgeslagen lijsten. Gebruik Claude in Chrome of de ingebouwde browser van de Claude-app, op https://www.google.com/maps. Ik ben daar zelf al ingelogd bij Google.
+Sla de plekken hieronder op in mijn Google Maps-account, verdeeld over 6 opgeslagen lijsten. Gebruik Claude in Chrome of de ingebouwde browser van de Claude-app, op https://www.google.com/maps. Ik ben daar zelf al ingelogd bij Google.
 
 Regels:
 - Log niet in en typ nooit een wachtwoord. Ben ik niet ingelogd, stop dan en zeg het me.
-- Verander, verwijder of deel niets anders in mijn account. Maak alleen deze 7 lijsten aan en voeg alleen deze plekken toe.
+- Verander, verwijder of deel niets anders in mijn account. Maak alleen deze 6 lijsten aan en voeg alleen deze plekken toe.
 - Gebruik niet mijn muis of toetsenbord (geen computerbediening): ik ben ondertussen met iets anders bezig. Werk alleen in de browser.
 - Werkwijze per plek: zoek op de zoekterm. Controleer of het resultaat in de goede stad of regio in Japan ligt. Klik op **Opslaan** en kies de juiste lijst. Zet de notitie erbij (via 'Notitie toevoegen' in de lijst, of het notitieveld na het opslaan).
 - Twijfel je of het resultaat klopt, of vind je de plek niet? Sla de plek dan over en zet hem op een lijstje. Geef me dat lijstje aan het eind.
 - Bestaat een lijst al, voeg dan alleen de plekken toe die er nog niet in staan.
 - Laat halverwege kort weten hoe ver je bent. Geef aan het eind een overzicht per lijst: hoeveel plekken zijn opgeslagen en welke zijn overgeslagen.
 
-Maak eerst deze 7 lijsten aan, privé, met precies deze namen:
+Maak eerst deze 6 lijsten aan, privé, met precies deze namen:
 - 🗼 Japan · Tokyo
 - 🏯 Japan · Kanazawa
 - ⛩️ Japan · Kyoto
 - 🕯️ Japan · Koyasan
 - 🐙 Japan · Osaka
 - 🤔 Japan · Misschien
-- 🍜 Japan · Eten (TikTok)
 
 ## 🗼 Japan · Tokyo
 
@@ -153,37 +152,3 @@ Maak eerst deze 7 lijsten aan, privé, met precies deze namen:
 | 1 | ZEN Chopsticks Workshop Gion Kyoto | ★ Kyoto (any day) · make your own chopsticks, ~£38 p.p. per the video (check the current price) |
 | 2 | Maikoya Nishiki, Kyoto | ★ Kyoto (any day) · tea ceremony in a kimono, paid (check price and book ahead) |
 | 3 | Katsuo-ji Temple, Minoh | ★ Osaka (half day) · daruma temple with the 6-stamp postcard. Half day from Osaka (Minoh-Kayano + bus); entry paid |
-
-## 🍜 Japan · Eten (TikTok)
-
-Alle eetplekken uit de TikToks, allemaal onder ~€35 p.p. Prijzen komen uit de video's (niet gecheckt).
-
-| # | Zoekterm | Notitie |
-|---|---|---|
-| 1 | Enshuya, Asakusa, Tokyo (遠州屋) | ★ 28 Jul · cheap seafood lunch sets, ~¥750 in an older video |
-| 2 | TACO-TACO Asakusa, Tokyo | ★ 28 Jul · crispy takoyaki wafers, snack in Asakusa |
-| 3 | Matcha Meijin Cafe, Asakusa, Tokyo | ★ 28 Jul · matcha break in Asakusa |
-| 4 | Kaneko Hannosuke Tawaramachi, Tokyo (金子半之助) | ★ 28 Jul · tempura rice bowl ~¥1,400 (he found it OK, not amazing) |
-| 5 | Leaves Coffee Roasters, Sumida, Tokyo | ★ 28 Jul · Tokyo's priciest coffee, Panama geisha ¥2,800 a cup; normal coffee cheaper |
-| 6 | Saru-suberi ramen, Shinjuku (さるすべり) | ★ 29 Jul · ramen ¥500 from 07:00–11:00, 10 min from Shinjuku station. Breakfast before Gotokuji |
-| 7 | Ikoma Sushi, Umegaoka, Setagaya (生駒寿司) | ★ 29 Jul · ¥500 lunch, 7 pieces. One stop from Gotokuji |
-| 8 | Katsuo Shokudo, Shibuya (かつお食堂) | ★ 29 Jul · bonito-flake breakfast ~¥2,000, queue before opening |
-| 9 | Maguro to Shari, Shibuya (まぐろとシャリ) | ★ 29 Jul · tuna rice bowls, order by tablet |
-| 10 | Mukai kaisendon, Shibuya (むかい) | ★ 29 Jul · seafood bowl in a house, 20 min walk from Shibuya; cheaper than Tsujihan |
-| 11 | Solo Pizza Napoletana, Sendagaya, Tokyo | ★ 29 Jul · whole Neapolitan pizza ¥500 (set with drink ¥800), Sendagaya |
-| 12 | JB's Tokyo burger, Yoyogi | ★ 29 Jul · smash burger from ¥500, near Yoyogi station |
-| 13 | I'm donut? Shibuya, Tokyo | ★ 29 Jul · hyped donuts, ~¥380 each, long queue |
-| 14 | CONA Shibuya, Dogenzaka, Tokyo | ★ 29 Jul · pizza ~¥550, open very late |
-| 15 | Hikiniku to Come Shibuya (挽肉と米) | ★ 29 Jul · grilled hamburger patties + rice refills. Reserve online Fridays 09:00 JST for the next week |
-| 16 | AGE.3 Ginza, Tokyo | ★ 31 Jul · fried sandwich pockets, whipped-cream one ¥100 |
-| 17 | Namae no nai Sushiya, Kabukicho, Shinjuku (名前のない寿司屋) | ★ 1 Aug · standing sushi bar, daily specials ¥10 a piece; one drink required |
-| 18 | Gyukatsu Motomura Shinjuku Nishiguchi | ★ 1 Aug · beef katsu set ~¥2,000 |
-| 19 | Konjiki Hototogisu, Shinjuku | ★ 1 Aug · Michelin-star ramen ~$10; ticket via QR, long wait |
-| 20 | Kayu San Chin, Keio Mall, Shinjuku (粥餐庁) | ★ 1 Aug · porridge breakfast set from ¥550, under Shinjuku station |
-| 21 | Ekibenya Matsuri, Tokyo Station (駅弁屋 祭) | ★ 2 Aug · lunch boxes from all over Japan, for the train to Kanazawa |
-| 22 | Maruzen Marunouchi (Oazo), Tokyo – Cafe 1869 | ★ 2 Aug · quiet cafe in the bookstore next to Tokyo Station (check opening time) |
-| 23 | Chuka Soba Ginza Hachigo, Tokyo (銀座八五) | ★ food list · Michelin-star ramen, ~70 bowls/day, tickets from ~08:00 |
-| 24 | Tsujihan Nihonbashi, Tokyo (つじ半) | ★ food list · famous seafood bowl ~¥1,250+; long queue |
-| 25 | Shodai udon, Ebisu, Tokyo | ★ food list · white curry udon ~¥1,300 |
-| 26 | Seirinkan, Nakameguro, Tokyo (聖林館) | ★ food list · famous Neapolitan pizza, ~¥3,600 incl. drink |
-| 27 | Rocco's New York Style Pizza, Tokyo | ★ food list · New York slices (north Tokyo, check location) |

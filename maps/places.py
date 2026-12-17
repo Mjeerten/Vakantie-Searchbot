@@ -130,5 +130,4 @@ P = [
 ('Tokyo', 'food list', 'Tsujihan (seafood bowl)', 'つじ半 日本橋', 'From TikTok: famous seafood bowl ~¥1,250+; long queue', 1),
 ('Tokyo', 'food list', 'Shodai (curry udon, Ebisu)', 'しょうだい 恵比寿', 'From TikTok: white curry udon ~¥1,300', 1),
 ('Tokyo', 'food list', 'Seirinkan (pizza, Nakameguro)', '聖林館', 'From TikTok: famous Neapolitan pizza, ~¥3,600 incl. drink', 1),
-('Tokyo', 'food list', "Rocco's New York Style Pizza", "ROCCO'S NEW YORK STYLE PIZZA", 'From TikTok: New York slices (north Tokyo, check location)', 1),
 ]
